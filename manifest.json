@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T10:14:18.169Z",
+  "updatedAt": "2026-12-09T10:42:57.765Z",
   "server": {
-    "version": "2.1.4",
-    "releasedAt": "2026-12-09T10:14:02.493Z",
-    "downloadPath": "releases/server-patch-v2.1.4.zip",
-    "sizeBytes": 1200149,
-    "sha256": "d2c4a7e0c5aace80d6c8c76cc4ef47527aee64856aec046f38b3fd14305e23f6",
-    "notes": "Server v2.1.4: Tu dong dong bo gio chuan UTC (-u + alarm set-time) cho moi ROM Boxphone va may moi bat/cam nong, tu loc va tu phuc hoi cuon chieu af-ac-enc-dat suy thoai (159 ky tu), cap workerId khong trung lap va bao ve Cookie khoi token loi."
+    "version": "2.1.5",
+    "releasedAt": "2026-12-09T10:42:41.767Z",
+    "downloadPath": "releases/server-patch-v2.1.5.zip",
+    "sizeBytes": 1205840,
+    "sha256": "79af0884f242caff39f86602d09dc73cc91a58985013c2078ffeadb8e16a80e2",
+    "notes": "Server v2.1.5: Sua loi getLongToken 26KB tren af-ac-enc-dat (chap nhan chuan SHPSSDK 159..4096 ky tu), tu dong khu trung lap workerId cho dan 35+ Boxphone giu Ghim May 1-1, khoi phuc ve Retry va giu nguyen dong bo gio chuan UTC."
   },
   "client": {
     "version": "2.2.7",
