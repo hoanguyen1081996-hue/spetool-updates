@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T17:17:25.788Z",
+  "updatedAt": "2026-12-09T17:51:30.145Z",
   "server": {
-    "version": "2.1.9",
-    "releasedAt": "2026-12-09T17:16:42.831Z",
-    "downloadPath": "releases/server-patch-v2.1.9.zip",
-    "sizeBytes": 1220025,
-    "sha256": "38b452a0cafdaa95293d7ef05aa83956cec8db4ef16092fe33a53d3d9f1bf6c0",
-    "notes": "Va triet de HTTP 418 Precheck/CreatePost: bo sung query string dong theo deviceModel, chuan hoa header PublishVideoActivity (loai x-api-source:rn), xoay android_id cuon chieu 1 may/lan, dong bo gio UTC va loai bo force-stop trong Watchdog"
+    "version": "2.1.10",
+    "releasedAt": "2026-12-09T17:51:13.612Z",
+    "downloadPath": "releases/server-patch-v2.1.10.zip",
+    "sizeBytes": 1245752,
+    "sha256": "54fd1673b2046eb696d74ea385738caa8fdfd324cb153ac343053189a1e0ebdc",
+    "notes": "Server v2.1.10: Tu dong phat hien may dinh 418 ALB (3 lan lien tiep) -> ha uu tien & xoay android_id tuan tu 1 may/lan (cooldown 10 phut), sua loi deepClean bo qua HomeActivity khien 9-10 may mat shps-token (cho du 7s), them nhip nghi 350ms giua Precheck va CreatePost"
   },
   "client": {
     "version": "2.2.9",
