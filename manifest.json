@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T12:57:50.897Z",
+  "updatedAt": "2026-12-09T17:17:25.788Z",
   "server": {
-    "version": "2.1.8",
-    "releasedAt": "2026-12-09T12:57:35.299Z",
-    "downloadPath": "releases/server-patch-v2.1.8.zip",
-    "sizeBytes": 1243280,
-    "sha256": "ad505f0173ebe736c91eef35fcad10160faa2bbb4078b9b8e34cc51264cd808d",
-    "notes": "Bo sung tu dong danh thuc HomeActivity khi ung dung o trang thai FLAG_STOPPED giup 100% may Boxphone len Online ngay khi khoi dong"
+    "version": "2.1.9",
+    "releasedAt": "2026-12-09T17:16:42.831Z",
+    "downloadPath": "releases/server-patch-v2.1.9.zip",
+    "sizeBytes": 1220025,
+    "sha256": "38b452a0cafdaa95293d7ef05aa83956cec8db4ef16092fe33a53d3d9f1bf6c0",
+    "notes": "Va triet de HTTP 418 Precheck/CreatePost: bo sung query string dong theo deviceModel, chuan hoa header PublishVideoActivity (loai x-api-source:rn), xoay android_id cuon chieu 1 may/lan, dong bo gio UTC va loai bo force-stop trong Watchdog"
   },
   "client": {
-    "version": "2.2.8",
-    "releasedAt": "2026-12-09T12:44:17.799Z",
-    "downloadPath": "releases/client-patch-v2.2.8.zip",
-    "sizeBytes": 2285096,
-    "sha256": "711b738d902f99b04a44134252ce2c0c68faf5d04ba227f5e99ac7a3a666bb7c",
-    "notes": "Khoi phuc on dinh cum 35+ may Boxphone (khong force-stop nen, khoi tao nhe shps-token 159 ky tu, dong bo gio chuan UTC va khop model 4 lop)"
+    "version": "2.2.9",
+    "releasedAt": "2026-12-09T17:16:57.254Z",
+    "downloadPath": "releases/client-patch-v2.2.9.zip",
+    "sizeBytes": 2326033,
+    "sha256": "4575aeec2f9844225121ec1579cc1e8a552abb5d676ee1aa3b8c1b6749006215",
+    "notes": "Va triet de HTTP 418 Precheck/CreatePost: bo sung query string dong theo deviceModel, chuan hoa header PublishVideoActivity (loai x-api-source:rn), xoay android_id cuon chieu 1 may/lan, dong bo gio UTC va loai bo force-stop trong Watchdog"
   }
 }
