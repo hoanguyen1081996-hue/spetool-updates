@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-03T10:51:58.014Z",
+  "updatedAt": "2026-12-09T10:14:18.169Z",
   "server": {
-    "version": "2.1.3",
-    "releasedAt": "2026-11-27T09:47:53.751Z",
-    "downloadPath": "releases/server-patch-v2.1.3.zip",
-    "sizeBytes": 1152187,
-    "sha256": "19b2daf17f01e66552fd617c9227d93765f0a2037090f19cf0e677f19bcf8b20",
-    "notes": "Server v2.1.3: Them windowsHide: true cho toan bo lenh ADB/Cloudflared va toi uu restart supervisor khi OTA de khong bao gio nhay cua so CMD, giu nguyen sua 418 Reup & Ban Video."
+    "version": "2.1.4",
+    "releasedAt": "2026-12-09T10:14:02.493Z",
+    "downloadPath": "releases/server-patch-v2.1.4.zip",
+    "sizeBytes": 1200149,
+    "sha256": "d2c4a7e0c5aace80d6c8c76cc4ef47527aee64856aec046f38b3fd14305e23f6",
+    "notes": "Server v2.1.4: Tu dong dong bo gio chuan UTC (-u + alarm set-time) cho moi ROM Boxphone va may moi bat/cam nong, tu loc va tu phuc hoi cuon chieu af-ac-enc-dat suy thoai (159 ky tu), cap workerId khong trung lap va bao ve Cookie khoi token loi."
   },
   "client": {
     "version": "2.2.7",
