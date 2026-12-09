@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T11:01:07.738Z",
+  "updatedAt": "2026-12-09T12:44:46.520Z",
   "server": {
-    "version": "2.1.6",
-    "releasedAt": "2026-12-09T11:00:52.333Z",
-    "downloadPath": "releases/server-patch-v2.1.6.zip",
-    "sizeBytes": 1209215,
-    "sha256": "4eca7cc664766aa143b359f99df738706d5bf3c9a7f544d3555103812922de10",
-    "notes": "Server v2.1.6: Giu chuan af-ac-enc-dat 400..4096 ky tu (HTTP 200 thuc nghiem, khong goi getLongToken 26KB) + tu deepClean nen 1 may/lan khi may ve 159 ky tu, khu trung workerId, dong bo gio UTC va hien thi log video thanh cong."
+    "version": "2.1.7",
+    "releasedAt": "2026-12-09T12:44:02.742Z",
+    "downloadPath": "releases/server-patch-v2.1.7.zip",
+    "sizeBytes": 1244307,
+    "sha256": "b6a1adbc3b3076fc5ae14d2a234f3287bde3814efbd114aa30ca9dadfaf6db2d",
+    "notes": "Khoi phuc on dinh cum 35+ may Boxphone (khong force-stop nen, khoi tao nhe shps-token 159 ky tu, dong bo gio chuan UTC va khop model 4 lop)"
   },
   "client": {
-    "version": "2.2.7",
-    "releasedAt": "2026-12-03T10:51:26.289Z",
-    "downloadPath": "releases/client-patch-v2.2.7.zip",
-    "sizeBytes": 2333169,
-    "sha256": "a175db0b32c895f1dba63dfcf4d3cc6af980ca197f9ac8399e1e1c916f8cf2eb",
-    "notes": "Vá lỗi lệch link Reup/Excel, dồn số liên tục Chế độ 2 khi rớt tải, mở rộng lọc Cookie >120 nick, cảnh báo giữ link gốc và tùy chọn dọn hàng chờ luồng dừng dở trước khi nhập Excel mới."
+    "version": "2.2.8",
+    "releasedAt": "2026-12-09T12:44:17.799Z",
+    "downloadPath": "releases/client-patch-v2.2.8.zip",
+    "sizeBytes": 2285096,
+    "sha256": "711b738d902f99b04a44134252ce2c0c68faf5d04ba227f5e99ac7a3a666bb7c",
+    "notes": "Khoi phuc on dinh cum 35+ may Boxphone (khong force-stop nen, khoi tao nhe shps-token 159 ky tu, dong bo gio chuan UTC va khop model 4 lop)"
   }
 }
