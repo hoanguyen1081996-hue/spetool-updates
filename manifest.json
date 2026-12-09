@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T10:42:57.765Z",
+  "updatedAt": "2026-12-09T11:01:07.738Z",
   "server": {
-    "version": "2.1.5",
-    "releasedAt": "2026-12-09T10:42:41.767Z",
-    "downloadPath": "releases/server-patch-v2.1.5.zip",
-    "sizeBytes": 1205840,
-    "sha256": "79af0884f242caff39f86602d09dc73cc91a58985013c2078ffeadb8e16a80e2",
-    "notes": "Server v2.1.5: Sua loi getLongToken 26KB tren af-ac-enc-dat (chap nhan chuan SHPSSDK 159..4096 ky tu), tu dong khu trung lap workerId cho dan 35+ Boxphone giu Ghim May 1-1, khoi phuc ve Retry va giu nguyen dong bo gio chuan UTC."
+    "version": "2.1.6",
+    "releasedAt": "2026-12-09T11:00:52.333Z",
+    "downloadPath": "releases/server-patch-v2.1.6.zip",
+    "sizeBytes": 1209215,
+    "sha256": "4eca7cc664766aa143b359f99df738706d5bf3c9a7f544d3555103812922de10",
+    "notes": "Server v2.1.6: Giu chuan af-ac-enc-dat 400..4096 ky tu (HTTP 200 thuc nghiem, khong goi getLongToken 26KB) + tu deepClean nen 1 may/lan khi may ve 159 ky tu, khu trung workerId, dong bo gio UTC va hien thi log video thanh cong."
   },
   "client": {
     "version": "2.2.7",
