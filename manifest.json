@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T12:44:46.520Z",
+  "updatedAt": "2026-12-09T12:57:50.897Z",
   "server": {
-    "version": "2.1.7",
-    "releasedAt": "2026-12-09T12:44:02.742Z",
-    "downloadPath": "releases/server-patch-v2.1.7.zip",
-    "sizeBytes": 1244307,
-    "sha256": "b6a1adbc3b3076fc5ae14d2a234f3287bde3814efbd114aa30ca9dadfaf6db2d",
-    "notes": "Khoi phuc on dinh cum 35+ may Boxphone (khong force-stop nen, khoi tao nhe shps-token 159 ky tu, dong bo gio chuan UTC va khop model 4 lop)"
+    "version": "2.1.8",
+    "releasedAt": "2026-12-09T12:57:35.299Z",
+    "downloadPath": "releases/server-patch-v2.1.8.zip",
+    "sizeBytes": 1243280,
+    "sha256": "ad505f0173ebe736c91eef35fcad10160faa2bbb4078b9b8e34cc51264cd808d",
+    "notes": "Bo sung tu dong danh thuc HomeActivity khi ung dung o trang thai FLAG_STOPPED giup 100% may Boxphone len Online ngay khi khoi dong"
   },
   "client": {
     "version": "2.2.8",
