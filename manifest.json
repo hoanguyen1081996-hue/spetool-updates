@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T17:51:30.145Z",
+  "updatedAt": "2026-12-09T20:30:33.601Z",
   "server": {
     "version": "2.1.10",
     "releasedAt": "2026-12-09T17:51:13.612Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.10: Tu dong phat hien may dinh 418 ALB (3 lan lien tiep) -> ha uu tien & xoay android_id tuan tu 1 may/lan (cooldown 10 phut), sua loi deepClean bo qua HomeActivity khien 9-10 may mat shps-token (cho du 7s), them nhip nghi 350ms giua Precheck va CreatePost"
   },
   "client": {
-    "version": "2.2.9",
-    "releasedAt": "2026-12-09T17:16:57.254Z",
-    "downloadPath": "releases/client-patch-v2.2.9.zip",
-    "sizeBytes": 2326033,
-    "sha256": "4575aeec2f9844225121ec1579cc1e8a552abb5d676ee1aa3b8c1b6749006215",
-    "notes": "Va triet de HTTP 418 Precheck/CreatePost: bo sung query string dong theo deviceModel, chuan hoa header PublishVideoActivity (loai x-api-source:rn), xoay android_id cuon chieu 1 may/lan, dong bo gio UTC va loai bo force-stop trong Watchdog"
+    "version": "2.3.0",
+    "releasedAt": "2026-12-09T20:29:49.040Z",
+    "downloadPath": "releases/client-patch-v2.3.0.zip",
+    "sizeBytes": 2895864,
+    "sha256": "2f2210f9c7208f90b864e8b868fa47c5bcc5d87cbe1882384d560fca721a6e50",
+    "notes": "Client v2.3.0: Tich hop Tab Studio Logo & Giong (9:16 WYSIWYG, ghep Random nhieu giong MP3 chia deu khong lap lien ke, luu Mau Preset), lien thong chon Mau + xem truoc 9:16 truc tiep trong Reup Che do 1 (chay gop 1-pass), bo sung Spintax Caption, tu loc @mention/link/SDT/tu cam, loc do dai video & tang toc cao/tai truoc song song"
   }
 }
