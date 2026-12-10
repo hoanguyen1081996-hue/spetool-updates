@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T11:29:16.222Z",
+  "updatedAt": "2026-12-10T11:56:36.764Z",
   "server": {
-    "version": "2.1.16",
-    "releasedAt": "2026-12-10T11:28:59.584Z",
-    "downloadPath": "releases/server-patch-v2.1.16.zip",
-    "sizeBytes": 1275274,
-    "sha256": "2d75d0136b27c2f4303ec16e4e7d35b9cd8025ffe99ed781170618a82833d16f",
-    "notes": "Mo rong tu cuu may OFFLINE bi loi 'timed out trying to sync up with agent' (khoi dong lai frida-server + reset app treo rieng tren may OFFLINE) de keo them 5-6 may len online"
+    "version": "2.1.17",
+    "releasedAt": "2026-12-10T11:55:48.817Z",
+    "downloadPath": "releases/server-patch-v2.1.17.zip",
+    "sizeBytes": 1295688,
+    "sha256": "9b6675349eb6012f035123b7a26bbbab272d27bee25b90a2c49c2784ebfa5948",
+    "notes": "Nang cap dieu phoi uu tien may tuoi 4 tang + excludeWorkerId tren Server v2.1.17; bo sung tu dong retry ngam 4 nhip tai buoc dang bai giu nguyen video_id (khong nen/upload lai) va giu Nhat Ky xanh muot tren Client v2.3.2"
   },
   "client": {
-    "version": "2.3.1",
-    "releasedAt": "2026-12-10T04:07:06.018Z",
-    "downloadPath": "releases/client-patch-v2.3.1.zip",
-    "sizeBytes": 2856180,
-    "sha256": "5ac7b13d2aed55ed62d837f4bae34884e26054edb31e04a4a30176801337b820",
-    "notes": "Server v2.1.11 & Client v2.3.1: Dong bo phan hoi 418 tu Client Direct ve Server (/api/v1/pool/report-alb), bat 418 theo cua so truot 2 phut, rut ngan cooldown xoay android_id xuong 4 phut + chu dong xoay moi 600 luot ky/may, sua 10 may degraded (resetSdkCache + leo thang heal), va tang retry Precheck len 3 luot tren Client"
+    "version": "2.3.2",
+    "releasedAt": "2026-12-10T11:56:03.864Z",
+    "downloadPath": "releases/client-patch-v2.3.2.zip",
+    "sizeBytes": 2885965,
+    "sha256": "a2c35e0444992244636166d8494e06b019c64c587c3dd28a300611658c49aacb",
+    "notes": "Nang cap dieu phoi uu tien may tuoi 4 tang + excludeWorkerId tren Server v2.1.17; bo sung tu dong retry ngam 4 nhip tai buoc dang bai giu nguyen video_id (khong nen/upload lai) va giu Nhat Ky xanh muot tren Client v2.3.2"
   }
 }
