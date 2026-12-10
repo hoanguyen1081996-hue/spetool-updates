@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T04:07:51.280Z",
+  "updatedAt": "2026-12-10T04:26:18.066Z",
   "server": {
-    "version": "2.1.11",
-    "releasedAt": "2026-12-10T04:06:47.898Z",
-    "downloadPath": "releases/server-patch-v2.1.11.zip",
-    "sizeBytes": 1239135,
-    "sha256": "0518a1285d20f4a903c2b4a39672b3c62aa5c0adffb908fa3095f4420bfc44e6",
-    "notes": "Server v2.1.11 & Client v2.3.1: Dong bo phan hoi 418 tu Client Direct ve Server (/api/v1/pool/report-alb), bat 418 theo cua so truot 2 phut, rut ngan cooldown xoay android_id xuong 4 phut + chu dong xoay moi 600 luot ky/may, sua 10 may degraded (resetSdkCache + leo thang heal), va tang retry Precheck len 3 luot tren Client"
+    "version": "2.1.12",
+    "releasedAt": "2026-12-10T04:26:01.471Z",
+    "downloadPath": "releases/server-patch-v2.1.12.zip",
+    "sizeBytes": 1230629,
+    "sha256": "dead7e775d8b27151335a8de2778249f4266e5f9cf78d5371af4b4a7e1d0a57e",
+    "notes": "Server v2.1.12: Tu hen gio xoay lai khi het cooldown (khong rot khoi hang doi), ha cooldown xoay android_id xuong 2.5 phut (800ms giua cac may), khoa co albFlagged khi dang dinh bao 418 (>=5x/60s), va keo 12 may degraded leo thang lam moi sau 1 lan warmup"
   },
   "client": {
     "version": "2.3.1",
