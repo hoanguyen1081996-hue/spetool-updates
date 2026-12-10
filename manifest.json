@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-09T20:30:33.601Z",
+  "updatedAt": "2026-12-10T04:07:51.280Z",
   "server": {
-    "version": "2.1.10",
-    "releasedAt": "2026-12-09T17:51:13.612Z",
-    "downloadPath": "releases/server-patch-v2.1.10.zip",
-    "sizeBytes": 1245752,
-    "sha256": "54fd1673b2046eb696d74ea385738caa8fdfd324cb153ac343053189a1e0ebdc",
-    "notes": "Server v2.1.10: Tu dong phat hien may dinh 418 ALB (3 lan lien tiep) -> ha uu tien & xoay android_id tuan tu 1 may/lan (cooldown 10 phut), sua loi deepClean bo qua HomeActivity khien 9-10 may mat shps-token (cho du 7s), them nhip nghi 350ms giua Precheck va CreatePost"
+    "version": "2.1.11",
+    "releasedAt": "2026-12-10T04:06:47.898Z",
+    "downloadPath": "releases/server-patch-v2.1.11.zip",
+    "sizeBytes": 1239135,
+    "sha256": "0518a1285d20f4a903c2b4a39672b3c62aa5c0adffb908fa3095f4420bfc44e6",
+    "notes": "Server v2.1.11 & Client v2.3.1: Dong bo phan hoi 418 tu Client Direct ve Server (/api/v1/pool/report-alb), bat 418 theo cua so truot 2 phut, rut ngan cooldown xoay android_id xuong 4 phut + chu dong xoay moi 600 luot ky/may, sua 10 may degraded (resetSdkCache + leo thang heal), va tang retry Precheck len 3 luot tren Client"
   },
   "client": {
-    "version": "2.3.0",
-    "releasedAt": "2026-12-09T20:29:49.040Z",
-    "downloadPath": "releases/client-patch-v2.3.0.zip",
-    "sizeBytes": 2895864,
-    "sha256": "2f2210f9c7208f90b864e8b868fa47c5bcc5d87cbe1882384d560fca721a6e50",
-    "notes": "Client v2.3.0: Tich hop Tab Studio Logo & Giong (9:16 WYSIWYG, ghep Random nhieu giong MP3 chia deu khong lap lien ke, luu Mau Preset), lien thong chon Mau + xem truoc 9:16 truc tiep trong Reup Che do 1 (chay gop 1-pass), bo sung Spintax Caption, tu loc @mention/link/SDT/tu cam, loc do dai video & tang toc cao/tai truoc song song"
+    "version": "2.3.1",
+    "releasedAt": "2026-12-10T04:07:06.018Z",
+    "downloadPath": "releases/client-patch-v2.3.1.zip",
+    "sizeBytes": 2856180,
+    "sha256": "5ac7b13d2aed55ed62d837f4bae34884e26054edb31e04a4a30176801337b820",
+    "notes": "Server v2.1.11 & Client v2.3.1: Dong bo phan hoi 418 tu Client Direct ve Server (/api/v1/pool/report-alb), bat 418 theo cua so truot 2 phut, rut ngan cooldown xoay android_id xuong 4 phut + chu dong xoay moi 600 luot ky/may, sua 10 may degraded (resetSdkCache + leo thang heal), va tang retry Precheck len 3 luot tren Client"
   }
 }
