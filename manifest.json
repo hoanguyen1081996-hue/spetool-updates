@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T04:26:18.066Z",
+  "updatedAt": "2026-12-10T04:44:06.989Z",
   "server": {
-    "version": "2.1.12",
-    "releasedAt": "2026-12-10T04:26:01.471Z",
-    "downloadPath": "releases/server-patch-v2.1.12.zip",
-    "sizeBytes": 1230629,
-    "sha256": "dead7e775d8b27151335a8de2778249f4266e5f9cf78d5371af4b4a7e1d0a57e",
-    "notes": "Server v2.1.12: Tu hen gio xoay lai khi het cooldown (khong rot khoi hang doi), ha cooldown xoay android_id xuong 2.5 phut (800ms giua cac may), khoa co albFlagged khi dang dinh bao 418 (>=5x/60s), va keo 12 may degraded leo thang lam moi sau 1 lan warmup"
+    "version": "2.1.13",
+    "releasedAt": "2026-12-10T04:43:47.930Z",
+    "downloadPath": "releases/server-patch-v2.1.13.zip",
+    "sizeBytes": 1274467,
+    "sha256": "c0f9f15905306885223fcdfb10f8a7c57937af28960e1f79eb09f6c8591e9e5e",
+    "notes": "Toi uu phuc hoi ket noi Frida song song 3 may/luot, uu tien may khoe + gian nhip backoff may loi, tu lam moi cau noi cong 5038+, retry sau xoay dinh danh & hien thi ro ly do OFFLINE"
   },
   "client": {
     "version": "2.3.1",
