@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T13:58:41.964Z",
+  "updatedAt": "2026-12-10T14:44:34.602Z",
   "server": {
-    "version": "2.1.18",
-    "releasedAt": "2026-12-10T13:58:26.301Z",
-    "downloadPath": "releases/server-patch-v2.1.18.zip",
-    "sizeBytes": 1284441,
-    "sha256": "a660f3dba915ec2652c1eab33939020b32c624aa0b985c7edf0726013641f87b",
-    "notes": "Server v2.1.18: LRU spread thay freshness-first (het don tai vao may vua xoay), AIMD pacing theo tung may, ghim nick-may co dinh theo serial, failover 418 act=2 chi sang may sach da nghi du, gioi han 2 may xoay android_id cung luc"
+    "version": "2.1.19",
+    "releasedAt": "2026-12-10T14:44:18.463Z",
+    "downloadPath": "releases/server-patch-v2.1.19.zip",
+    "sizeBytes": 1296136,
+    "sha256": "01f78c5a91328c4605364b42a40672c52f879decb2afda863612516be974ce8a",
+    "notes": "Server v2.1.19: Circuit Breaker theo tai khoan (3 lan 418 lien tiep nghi 10 phut + half-open probe), chong nick 418 lam ban may sach, giam precheck retry (2/1), bo log chan doan proxy/model/appVer/client/worker an toan khong lo mat khau"
   },
   "client": {
     "version": "2.3.2",
