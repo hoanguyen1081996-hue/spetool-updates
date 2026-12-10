@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T10:29:04.331Z",
+  "updatedAt": "2026-12-10T11:29:16.222Z",
   "server": {
-    "version": "2.1.15",
-    "releasedAt": "2026-12-10T10:28:46.498Z",
-    "downloadPath": "releases/server-patch-v2.1.15.zip",
-    "sizeBytes": 1290719,
-    "sha256": "29cf942e2c106917e692eb2c8cf6c98c3ff5f8c231bb96793f19262561706f89",
-    "notes": "Tu khoi dong lai frida-server quyen root cho rieng may OFFLINE bi Unable to access process / Attach timeout (cuu 8-10 may mat ket noi), ha xoay chu dong 100 luot / cooldown 90s va xoay song song 4 may khi >=18 may"
+    "version": "2.1.16",
+    "releasedAt": "2026-12-10T11:28:59.584Z",
+    "downloadPath": "releases/server-patch-v2.1.16.zip",
+    "sizeBytes": 1275274,
+    "sha256": "2d75d0136b27c2f4303ec16e4e7d35b9cd8025ffe99ed781170618a82833d16f",
+    "notes": "Mo rong tu cuu may OFFLINE bi loi 'timed out trying to sync up with agent' (khoi dong lai frida-server + reset app treo rieng tren may OFFLINE) de keo them 5-6 may len online"
   },
   "client": {
     "version": "2.3.1",
