@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T14:44:34.602Z",
+  "updatedAt": "2026-12-10T15:15:53.404Z",
   "server": {
-    "version": "2.1.19",
-    "releasedAt": "2026-12-10T14:44:18.463Z",
-    "downloadPath": "releases/server-patch-v2.1.19.zip",
-    "sizeBytes": 1296136,
-    "sha256": "01f78c5a91328c4605364b42a40672c52f879decb2afda863612516be974ce8a",
-    "notes": "Server v2.1.19: Circuit Breaker theo tai khoan (3 lan 418 lien tiep nghi 10 phut + half-open probe), chong nick 418 lam ban may sach, giam precheck retry (2/1), bo log chan doan proxy/model/appVer/client/worker an toan khong lo mat khau"
+    "version": "2.1.20",
+    "releasedAt": "2026-12-10T15:15:37.430Z",
+    "downloadPath": "releases/server-patch-v2.1.20.zip",
+    "sizeBytes": 1333357,
+    "sha256": "75b046bdb809997f1b5de21066c0645722c4f37b0c9ced9118854daa7da60d89",
+    "notes": "Server v2.1.20: Nang bang chuyen xoay dinh danh thich ung 1..6 may theo quy mo cum (6 may khi >=28 may online), sap xep uu tien may cu nhat het cooldown truoc & Watchdog tu quet cuu may albFlagged >90s tranh ket 8-10 phut"
   },
   "client": {
     "version": "2.3.2",
