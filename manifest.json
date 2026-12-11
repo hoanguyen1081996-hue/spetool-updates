@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T11:09:33.196Z",
+  "updatedAt": "2026-12-11T11:45:20.516Z",
   "server": {
-    "version": "2.1.22",
-    "releasedAt": "2026-12-11T11:09:09.678Z",
-    "downloadPath": "releases/server-patch-v2.1.22.zip",
-    "sizeBytes": 1327170,
-    "sha256": "097b1a48920b6147efac7ecdaa3fbb4c952ac37d0c3c00ec01c0fab155f731af",
-    "notes": "Server v2.1.22: Tu dong hoa 100% phuc hoi may OFFLINE 3 tang (tu bat man hinh/mo khoa, tu khoi dong lai frida-server quyen root khi mat PID, va AutoReboot 1 may/luot cooldown 20p cho may treo cung >=5 lan)"
+    "version": "2.1.23",
+    "releasedAt": "2026-12-11T11:44:55.112Z",
+    "downloadPath": "releases/server-patch-v2.1.23.zip",
+    "sizeBytes": 1332984,
+    "sha256": "b33f8cb662a0635c3b7055ce364cc59092b9f3f821ef126c32b719850ee2a269",
+    "notes": "Server v2.1.23: Tach biet loi Proxy ban voi may ky (chi xoay android_id khi >=2 Proxy khac nhau cung dinh 418 tren 1 may), va ro ri session.close() + randomTlsExtensionOrder trong tls-relay-worker va ha MAX_ROUNDS=1 cat luot ky rong"
   },
   "client": {
     "version": "2.3.3",
