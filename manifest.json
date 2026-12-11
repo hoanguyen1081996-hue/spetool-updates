@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T11:45:20.516Z",
+  "updatedAt": "2026-12-11T11:47:52.434Z",
   "server": {
     "version": "2.1.23",
     "releasedAt": "2026-12-11T11:44:55.112Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.23: Tach biet loi Proxy ban voi may ky (chi xoay android_id khi >=2 Proxy khac nhau cung dinh 418 tren 1 may), va ro ri session.close() + randomTlsExtensionOrder trong tls-relay-worker va ha MAX_ROUNDS=1 cat luot ky rong"
   },
   "client": {
-    "version": "2.3.3",
-    "releasedAt": "2026-12-11T06:36:40.308Z",
-    "downloadPath": "releases/client-patch-v2.3.3.zip",
-    "sizeBytes": 2955572,
-    "sha256": "1ced70f331d7b11ccc1be61f5da03019f91a21451e9401216e0be1992b35ca05",
-    "notes": "Client v2.3.3: Gioi han thong minh 50 video/ngay theo tung tai khoan (UTC+7), du 50 tu dong nghi toi 00:00 ngay mai de xoay 100% slot sang cac acc chua du 50, ho tro Reup tu dua video vao hang doi cho ngay mai & tu xoa task da hoan thanh tranh chay lai"
+    "version": "2.3.4",
+    "releasedAt": "2026-12-11T11:46:58.402Z",
+    "downloadPath": "releases/client-patch-v2.3.4.zip",
+    "sizeBytes": 2915330,
+    "sha256": "3b7a40e94ef14d46567be23eb588cd9d241d6a303f26e2c15bb2a1b9bbbfc396",
+    "notes": "Client v2.3.4: Hien thi chinh xac tung loai loi cho khach (Proxy loi ket noi, Nghen Proxy, Cookie het han, Proxy bi chan 418, Du 50 video/ngay, Khoa tai khoan) thay vi bao chung chung & sua randomTlsExtensionOrder"
   }
 }
