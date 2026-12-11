@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T12:55:43.160Z",
+  "updatedAt": "2026-12-11T13:13:04.611Z",
   "server": {
-    "version": "2.1.24",
-    "releasedAt": "2026-12-11T12:54:38.304Z",
-    "downloadPath": "releases/server-patch-v2.1.24.zip",
-    "sizeBytes": 1357392,
-    "sha256": "f955f9895de406e443cdaeb0e66336aa5d4e59dc7fa301842ce15a038c3b8702",
-    "notes": "Khắc phục triệt để lỗi Shopee 418 do User-Agent (khôi phục chuẩn okhttp/3.12.4 app_type=1 của bản gốc tốc độ cao trên cả Server và Client) + sửa nhãn thông báo lỗi 418 không đổ nhầm cho Proxy"
+    "version": "2.1.25",
+    "releasedAt": "2026-12-11T13:12:39.743Z",
+    "downloadPath": "releases/server-patch-v2.1.25.zip",
+    "sizeBytes": 1332876,
+    "sha256": "f1f7d4489a09d944445c2ce143b429dc720cbd8846b2906a5cf3d0da48dd48b0",
+    "notes": "Chống vòng xoáy giam máy albFlagged (trần tối đa 20% máy bị gắn cờ, tự gỡ sau 45s thay vì 15 phút, tắt tự động tắt/xoay máy khỏe sau 100 lượt ký) giúp giữ >=80% dàn máy rải tải đều chuẩn v2.1.0"
   },
   "client": {
     "version": "2.3.5",
