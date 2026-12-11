@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T22:05:09.276Z",
+  "updatedAt": "2026-12-11T22:39:03.617Z",
   "server": {
-    "version": "2.1.28",
-    "releasedAt": "2026-12-11T22:04:52.299Z",
-    "downloadPath": "releases/server-patch-v2.1.28.zip",
-    "sizeBytes": 1337893,
-    "sha256": "b48848d2a41364245e53410cb8d2c0f82f63dc659e77bdaa906164e4a93c4c5e",
-    "notes": "Bat xoay dinh danh android_id 100% NGAM qua ContentProvider (KHONG mo App Shopee len man hinh, KHONG captcha, KHONG tu reboot may), sua tra ve boolean cho wakeShopeeApp va giu dan may 3.87.12 luon tuoi vuot 418 on dinh"
+    "version": "2.1.29",
+    "releasedAt": "2026-12-11T22:38:46.413Z",
+    "downloadPath": "releases/server-patch-v2.1.29.zip",
+    "sizeBytes": 1340876,
+    "sha256": "ee82bd8e01d5f46e7a24112238425ae38e52a089efdfc698ba781dc82d5266d0",
+    "notes": "Giu cung 1 may giua Precheck->CreatePost (allowAlbFlagged tren targetWorkerId), tu giai cuu ngam may OFFLINE treo timed out trying to sync up with agent (reset PID Shopee + shopee_session.xml + wake ContentProvider) va xoa apm_sg.xml khi xoay android_id"
   },
   "client": {
     "version": "2.3.5",
