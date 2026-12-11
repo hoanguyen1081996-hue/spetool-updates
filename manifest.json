@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-10T19:17:42.068Z",
+  "updatedAt": "2026-12-11T06:37:14.658Z",
   "server": {
     "version": "2.1.21",
     "releasedAt": "2026-12-10T19:17:26.403Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.21: Them timeout 3s cho unload/detach, 8s cho createScript, Hard Timeout 50s cho moi luot healWorkerSafe va Watchdog tu giai phong may ket HEALING >90s chong treo bang chuyen xoay"
   },
   "client": {
-    "version": "2.3.2",
-    "releasedAt": "2026-12-10T11:56:03.864Z",
-    "downloadPath": "releases/client-patch-v2.3.2.zip",
-    "sizeBytes": 2885965,
-    "sha256": "a2c35e0444992244636166d8494e06b019c64c587c3dd28a300611658c49aacb",
-    "notes": "Nang cap dieu phoi uu tien may tuoi 4 tang + excludeWorkerId tren Server v2.1.17; bo sung tu dong retry ngam 4 nhip tai buoc dang bai giu nguyen video_id (khong nen/upload lai) va giu Nhat Ky xanh muot tren Client v2.3.2"
+    "version": "2.3.3",
+    "releasedAt": "2026-12-11T06:36:40.308Z",
+    "downloadPath": "releases/client-patch-v2.3.3.zip",
+    "sizeBytes": 2955572,
+    "sha256": "1ced70f331d7b11ccc1be61f5da03019f91a21451e9401216e0be1992b35ca05",
+    "notes": "Client v2.3.3: Gioi han thong minh 50 video/ngay theo tung tai khoan (UTC+7), du 50 tu dong nghi toi 00:00 ngay mai de xoay 100% slot sang cac acc chua du 50, ho tro Reup tu dua video vao hang doi cho ngay mai & tu xoa task da hoan thanh tranh chay lai"
   }
 }
