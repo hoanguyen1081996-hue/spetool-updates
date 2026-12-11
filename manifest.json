@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T20:21:54.630Z",
+  "updatedAt": "2026-12-11T21:46:05.457Z",
   "server": {
-    "version": "2.1.26",
-    "releasedAt": "2026-12-11T20:21:35.322Z",
-    "downloadPath": "releases/server-patch-v2.1.26.zip",
-    "sizeBytes": 1358184,
-    "sha256": "49bbd5859c824a6b3de5cb3a28be7fc9e39f97bf74696d22237afd78b782407d",
-    "notes": "Gỡ bỏ khóa tài khoản 10 phút (accountCircuitBreaker), tự cách ly máy zombie lỗi ký liên tiếp >=5 lần, khôi phục xoay chủ động 80 lượt và hiển thị phiên bản apkVersion của từng máy ký trên /api/v1/pool/devices"
+    "version": "2.1.27",
+    "releasedAt": "2026-12-11T21:45:44.969Z",
+    "downloadPath": "releases/server-patch-v2.1.27.zip",
+    "sizeBytes": 1333646,
+    "sha256": "d0c96fc06562e72df6530316278e22b5d1d9037f378306527acf888a653d42d5",
+    "notes": "Tắt hẳn cơ chế tự khởi động lại điện thoại (autoReboot) và tự mở giao diện App Shopee (RollingHeal/HomeActivity_) để tránh captcha và ngắt quãng cụm máy; giữ App chạy ngầm im lặng chuẩn v2.1.0 và chỉ khởi động lại frida-server ngầm khi máy mất nối"
   },
   "client": {
     "version": "2.3.5",
