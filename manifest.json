@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T06:37:14.658Z",
+  "updatedAt": "2026-12-11T11:09:33.196Z",
   "server": {
-    "version": "2.1.21",
-    "releasedAt": "2026-12-10T19:17:26.403Z",
-    "downloadPath": "releases/server-patch-v2.1.21.zip",
-    "sizeBytes": 1324164,
-    "sha256": "eecd929cb8e4994c3eedab4ab71b382787d3f336505b4c11743ab1911f3f0afb",
-    "notes": "Server v2.1.21: Them timeout 3s cho unload/detach, 8s cho createScript, Hard Timeout 50s cho moi luot healWorkerSafe va Watchdog tu giai phong may ket HEALING >90s chong treo bang chuyen xoay"
+    "version": "2.1.22",
+    "releasedAt": "2026-12-11T11:09:09.678Z",
+    "downloadPath": "releases/server-patch-v2.1.22.zip",
+    "sizeBytes": 1327170,
+    "sha256": "097b1a48920b6147efac7ecdaa3fbb4c952ac37d0c3c00ec01c0fab155f731af",
+    "notes": "Server v2.1.22: Tu dong hoa 100% phuc hoi may OFFLINE 3 tang (tu bat man hinh/mo khoa, tu khoi dong lai frida-server quyen root khi mat PID, va AutoReboot 1 may/luot cooldown 20p cho may treo cung >=5 lan)"
   },
   "client": {
     "version": "2.3.3",
