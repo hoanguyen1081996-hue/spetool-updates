@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T11:47:52.434Z",
+  "updatedAt": "2026-12-11T12:55:43.160Z",
   "server": {
-    "version": "2.1.23",
-    "releasedAt": "2026-12-11T11:44:55.112Z",
-    "downloadPath": "releases/server-patch-v2.1.23.zip",
-    "sizeBytes": 1332984,
-    "sha256": "b33f8cb662a0635c3b7055ce364cc59092b9f3f821ef126c32b719850ee2a269",
-    "notes": "Server v2.1.23: Tach biet loi Proxy ban voi may ky (chi xoay android_id khi >=2 Proxy khac nhau cung dinh 418 tren 1 may), va ro ri session.close() + randomTlsExtensionOrder trong tls-relay-worker va ha MAX_ROUNDS=1 cat luot ky rong"
+    "version": "2.1.24",
+    "releasedAt": "2026-12-11T12:54:38.304Z",
+    "downloadPath": "releases/server-patch-v2.1.24.zip",
+    "sizeBytes": 1357392,
+    "sha256": "f955f9895de406e443cdaeb0e66336aa5d4e59dc7fa301842ce15a038c3b8702",
+    "notes": "Khắc phục triệt để lỗi Shopee 418 do User-Agent (khôi phục chuẩn okhttp/3.12.4 app_type=1 của bản gốc tốc độ cao trên cả Server và Client) + sửa nhãn thông báo lỗi 418 không đổ nhầm cho Proxy"
   },
   "client": {
-    "version": "2.3.4",
-    "releasedAt": "2026-12-11T11:46:58.402Z",
-    "downloadPath": "releases/client-patch-v2.3.4.zip",
-    "sizeBytes": 2915330,
-    "sha256": "3b7a40e94ef14d46567be23eb588cd9d241d6a303f26e2c15bb2a1b9bbbfc396",
-    "notes": "Client v2.3.4: Hien thi chinh xac tung loai loi cho khach (Proxy loi ket noi, Nghen Proxy, Cookie het han, Proxy bi chan 418, Du 50 video/ngay, Khoa tai khoan) thay vi bao chung chung & sua randomTlsExtensionOrder"
+    "version": "2.3.5",
+    "releasedAt": "2026-12-11T12:54:58.671Z",
+    "downloadPath": "releases/client-patch-v2.3.5.zip",
+    "sizeBytes": 2893017,
+    "sha256": "5ff3ec7c2fbf0e696b933017a307bf79aad8cacabed2f4512c74bcc8b89c6d38",
+    "notes": "Khắc phục triệt để lỗi Shopee 418 do User-Agent (khôi phục chuẩn okhttp/3.12.4 app_type=1 của bản gốc tốc độ cao trên cả Server và Client) + sửa nhãn thông báo lỗi 418 không đổ nhầm cho Proxy"
   }
 }
