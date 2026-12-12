@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-12T14:54:26.739Z",
+  "updatedAt": "2026-12-12T16:04:13.329Z",
   "server": {
-    "version": "2.1.30",
-    "releasedAt": "2026-12-12T14:53:10.354Z",
-    "downloadPath": "releases/server-patch-v2.1.30.zip",
-    "sizeBytes": 1311371,
-    "sha256": "f5385f5c5fb9cb53fb009c911e0ad6c527c32ee90838eed080f8eacf5c468884",
-    "notes": "Triet tieu loi 418: loai bo preset SM-G955F bi WAF chan & tu dong di tru an toan, khoa doc quyen 1 tac vu/worker (max_concurrent=1) tach hang doi PASS/FAIL, bao toan chung chi SHPSSDK goc (SPHelper_sp_main.xml/mmkv) va uu tien thiet bi APK >= 3.86"
+    "version": "2.1.31",
+    "releasedAt": "2026-12-12T16:03:00.577Z",
+    "downloadPath": "releases/server-patch-v2.1.31.zip",
+    "sizeBytes": 1440416,
+    "sha256": "7f2622d98bb155cc6a886e2503369bf05dddf76bf106d2ae0219fc5d18d4da7f",
+    "notes": "Khoa cung 100% force-stop/alb_418_rotate khi gap 418 (chi tam dung tai khoan, giu nguyen worker song + pacing 1200-1500ms), bo sung API/UI Lam sach & Khoi tao chuan 15s theo lo cho spetool.io.vn (/api/v1/pool/clean-reinit), chuan hoa supervisor-3199 va di tru SM-G955F"
   },
   "client": {
-    "version": "2.3.6",
-    "releasedAt": "2026-12-12T14:53:34.941Z",
-    "downloadPath": "releases/client-patch-v2.3.6.zip",
-    "sizeBytes": 2970775,
-    "sha256": "afaa9a92d4aa5a15f770744e0381e073c2954e68db0f79f952994f832fbba8a2",
-    "notes": "Triet tieu loi 418: loai bo preset SM-G955F bi WAF chan & tu dong di tru an toan, khoa doc quyen 1 tac vu/worker (max_concurrent=1) tach hang doi PASS/FAIL, bao toan chung chi SHPSSDK goc (SPHelper_sp_main.xml/mmkv) va uu tien thiet bi APK >= 3.86"
+    "version": "2.3.7",
+    "releasedAt": "2026-12-12T16:03:24.751Z",
+    "downloadPath": "releases/client-patch-v2.3.7.zip",
+    "sizeBytes": 3022282,
+    "sha256": "528ab862f8b7f5eecbde002563a85edd1d90c02638a41126a38e7480b89b3943",
+    "notes": "Khoa cung 100% force-stop/alb_418_rotate khi gap 418 (chi tam dung tai khoan, giu nguyen worker song + pacing 1200-1500ms), bo sung API/UI Lam sach & Khoi tao chuan 15s theo lo cho spetool.io.vn (/api/v1/pool/clean-reinit), chuan hoa supervisor-3199 va di tru SM-G955F"
   }
 }
