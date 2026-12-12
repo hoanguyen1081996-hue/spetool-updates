@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-12T16:04:13.329Z",
+  "updatedAt": "2026-12-12T16:43:19.848Z",
   "server": {
-    "version": "2.1.31",
-    "releasedAt": "2026-12-12T16:03:00.577Z",
-    "downloadPath": "releases/server-patch-v2.1.31.zip",
-    "sizeBytes": 1440416,
-    "sha256": "7f2622d98bb155cc6a886e2503369bf05dddf76bf106d2ae0219fc5d18d4da7f",
-    "notes": "Khoa cung 100% force-stop/alb_418_rotate khi gap 418 (chi tam dung tai khoan, giu nguyen worker song + pacing 1200-1500ms), bo sung API/UI Lam sach & Khoi tao chuan 15s theo lo cho spetool.io.vn (/api/v1/pool/clean-reinit), chuan hoa supervisor-3199 va di tru SM-G955F"
+    "version": "2.1.32",
+    "releasedAt": "2026-12-12T16:42:54.164Z",
+    "downloadPath": "releases/server-patch-v2.1.32.zip",
+    "sizeBytes": 1436942,
+    "sha256": "dcd5bd9972de93aab1997350d95d00501f8c0164d7c3552c4f4d04468e7e9409",
+    "notes": "Va Clean-Reinit 15s cho APK 3.87.12: mo qua LAUNCHER chuan (com.shopee.app.biz.home.ui.home.HomeActivity) sinh du 16KB SPHelper_sp_main.xml + sz_test (khac phuc loi HomeActivity_ treo tren 3.87.12), mac dinh ALL (lo 4 may)"
   },
   "client": {
     "version": "2.3.7",
