@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-11T22:39:03.617Z",
+  "updatedAt": "2026-12-12T14:54:26.739Z",
   "server": {
-    "version": "2.1.29",
-    "releasedAt": "2026-12-11T22:38:46.413Z",
-    "downloadPath": "releases/server-patch-v2.1.29.zip",
-    "sizeBytes": 1340876,
-    "sha256": "ee82bd8e01d5f46e7a24112238425ae38e52a089efdfc698ba781dc82d5266d0",
-    "notes": "Giu cung 1 may giua Precheck->CreatePost (allowAlbFlagged tren targetWorkerId), tu giai cuu ngam may OFFLINE treo timed out trying to sync up with agent (reset PID Shopee + shopee_session.xml + wake ContentProvider) va xoa apm_sg.xml khi xoay android_id"
+    "version": "2.1.30",
+    "releasedAt": "2026-12-12T14:53:10.354Z",
+    "downloadPath": "releases/server-patch-v2.1.30.zip",
+    "sizeBytes": 1311371,
+    "sha256": "f5385f5c5fb9cb53fb009c911e0ad6c527c32ee90838eed080f8eacf5c468884",
+    "notes": "Triet tieu loi 418: loai bo preset SM-G955F bi WAF chan & tu dong di tru an toan, khoa doc quyen 1 tac vu/worker (max_concurrent=1) tach hang doi PASS/FAIL, bao toan chung chi SHPSSDK goc (SPHelper_sp_main.xml/mmkv) va uu tien thiet bi APK >= 3.86"
   },
   "client": {
-    "version": "2.3.5",
-    "releasedAt": "2026-12-11T12:54:58.671Z",
-    "downloadPath": "releases/client-patch-v2.3.5.zip",
-    "sizeBytes": 2893017,
-    "sha256": "5ff3ec7c2fbf0e696b933017a307bf79aad8cacabed2f4512c74bcc8b89c6d38",
-    "notes": "Khắc phục triệt để lỗi Shopee 418 do User-Agent (khôi phục chuẩn okhttp/3.12.4 app_type=1 của bản gốc tốc độ cao trên cả Server và Client) + sửa nhãn thông báo lỗi 418 không đổ nhầm cho Proxy"
+    "version": "2.3.6",
+    "releasedAt": "2026-12-12T14:53:34.941Z",
+    "downloadPath": "releases/client-patch-v2.3.6.zip",
+    "sizeBytes": 2970775,
+    "sha256": "afaa9a92d4aa5a15f770744e0381e073c2954e68db0f79f952994f832fbba8a2",
+    "notes": "Triet tieu loi 418: loai bo preset SM-G955F bi WAF chan & tu dong di tru an toan, khoa doc quyen 1 tac vu/worker (max_concurrent=1) tach hang doi PASS/FAIL, bao toan chung chi SHPSSDK goc (SPHelper_sp_main.xml/mmkv) va uu tien thiet bi APK >= 3.86"
   }
 }
