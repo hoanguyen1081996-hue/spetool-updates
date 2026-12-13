@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-13T04:00:35.677Z",
+  "updatedAt": "2026-12-13T04:41:50.286Z",
   "server": {
-    "version": "2.1.33",
-    "releasedAt": "2026-12-13T03:59:07.336Z",
-    "downloadPath": "releases/server-patch-v2.1.33.zip",
-    "sizeBytes": 1526609,
-    "sha256": "31bfe064f68805c7762ea02ad1a5a82e720da4afdf5b12bf9dab2e6be8b5142e",
-    "notes": "Khoa 3.87.12+ (khong tran may <3.87.12 khi warmup/ban), tuan tu hoa Frida attach/detach (chong crash Windows), tu dong Magisk DenyList + CleanReinit biz/text/precheck, act=2 resign cung worker, xac thuc 422/Base64URL/shared TLS va dong bo client-info"
+    "version": "2.1.34",
+    "releasedAt": "2026-12-13T04:40:22.381Z",
+    "downloadPath": "releases/server-patch-v2.1.34.zip",
+    "sizeBytes": 1509215,
+    "sha256": "8981fbf8d78ee394d4e40185aa815b52073a1731222935e065554f2d52f43614",
+    "notes": "Fix strictPin FIFO _pinQueue chong cuop worker (8s timeout) tren farm dong nguoi 3099, giu excludeWorkerId trong waitQueue, dong bo apkVersion tu client-info & auto-retry khi pinned CreatePost mat ket noi"
   },
   "client": {
-    "version": "2.3.8",
-    "releasedAt": "2026-12-13T03:59:36.276Z",
-    "downloadPath": "releases/client-patch-v2.3.8.zip",
-    "sizeBytes": 3060180,
-    "sha256": "06d687aea7ddf2f33dbbb9b8937addc8036f561e15b90ffc5f4798d2149218bd",
-    "notes": "Khoa 3.87.12+ (khong tran may <3.87.12 khi warmup/ban), tuan tu hoa Frida attach/detach (chong crash Windows), tu dong Magisk DenyList + CleanReinit biz/text/precheck, act=2 resign cung worker, xac thuc 422/Base64URL/shared TLS va dong bo client-info"
+    "version": "2.3.9",
+    "releasedAt": "2026-12-13T04:40:54.986Z",
+    "downloadPath": "releases/client-patch-v2.3.9.zip",
+    "sizeBytes": 3022663,
+    "sha256": "928d560aba122f502404f647b7b65332af13ab8cf2d4b22b121a3d889cc6db38",
+    "notes": "Fix strictPin FIFO _pinQueue chong cuop worker (8s timeout) tren farm dong nguoi 3099, giu excludeWorkerId trong waitQueue, dong bo apkVersion tu client-info & auto-retry khi pinned CreatePost mat ket noi"
   }
 }
