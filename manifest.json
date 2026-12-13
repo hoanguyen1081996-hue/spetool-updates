@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-13T04:41:50.286Z",
+  "updatedAt": "2026-12-13T05:15:03.745Z",
   "server": {
     "version": "2.1.34",
     "releasedAt": "2026-12-13T04:40:22.381Z",
@@ -11,11 +11,11 @@
     "notes": "Fix strictPin FIFO _pinQueue chong cuop worker (8s timeout) tren farm dong nguoi 3099, giu excludeWorkerId trong waitQueue, dong bo apkVersion tu client-info & auto-retry khi pinned CreatePost mat ket noi"
   },
   "client": {
-    "version": "2.3.9",
-    "releasedAt": "2026-12-13T04:40:54.986Z",
-    "downloadPath": "releases/client-patch-v2.3.9.zip",
-    "sizeBytes": 3022663,
-    "sha256": "928d560aba122f502404f647b7b65332af13ab8cf2d4b22b121a3d889cc6db38",
-    "notes": "Fix strictPin FIFO _pinQueue chong cuop worker (8s timeout) tren farm dong nguoi 3099, giu excludeWorkerId trong waitQueue, dong bo apkVersion tu client-info & auto-retry khi pinned CreatePost mat ket noi"
+    "version": "2.3.10",
+    "releasedAt": "2026-12-13T05:14:05.464Z",
+    "downloadPath": "releases/client-patch-v2.3.10.zip",
+    "sizeBytes": 3042217,
+    "sha256": "9ae57b5d03fb32ccd04f10309e1845b3cd08128f43407d25b2b957dd852d835a",
+    "notes": "Client v2.3.10: tu dong DUNG (status=stop) khi du 50 video/ngay, bao loi chinh xac tung buoc dang & xoa do oan Proxy/Cookie/validateFile, retry task moi 25s toi da 5 lan moi bao loi, dan cach random 60-180s"
   }
 }
