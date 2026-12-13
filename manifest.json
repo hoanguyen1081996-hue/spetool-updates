@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-13T15:23:11.221Z",
+  "updatedAt": "2026-12-13T16:07:19.309Z",
   "server": {
-    "version": "2.1.36",
-    "releasedAt": "2026-12-13T15:22:13.791Z",
-    "downloadPath": "releases/server-patch-v2.1.36.zip",
-    "sizeBytes": 1502041,
-    "sha256": "04097cdc052743c1d6c5cc444bbbb7475197433832d24b5c4955f0ede786de20",
-    "notes": "Server v2.1.36 & Client v2.3.12: Khoa cung APK >= 3.87.12 va cach ly may chua root/3.86.40 (0% pass), mo xoay may lien hoan 4x6 khi Precheck dinh 418 act=2 + ghi nhan burned worker 90s, Clean-Reinit ALL chi quet may 3.87.12+"
+    "version": "2.1.37",
+    "releasedAt": "2026-12-13T16:06:17.335Z",
+    "downloadPath": "releases/server-patch-v2.1.37.zip",
+    "sizeBytes": 1524899,
+    "sha256": "55234fb240a4450795d42d7db333caa55c32feb31c1d2584e44dc394f9b2a882",
+    "notes": "Server v2.1.37 + Client v2.3.13: Khôi phục Auto Clean-Reinit tự động làm tươi shps-token theo lô 1-3 máy an toàn (0 crash Frida, fallback mở HomeActivity_ + 3-try verify shps-token), cắt bão gọi lặp 4x excludeHop và giảm TTL burned-worker xuống 30s"
   },
   "client": {
-    "version": "2.3.12",
-    "releasedAt": "2026-12-13T15:22:33.191Z",
-    "downloadPath": "releases/client-patch-v2.3.12.zip",
-    "sizeBytes": 3084550,
-    "sha256": "53108a01caacb918c15cc63228c38fde60253b53e559527f9fb37e2686ce2b7d",
-    "notes": "Server v2.1.36 & Client v2.3.12: Khoa cung APK >= 3.87.12 va cach ly may chua root/3.86.40 (0% pass), mo xoay may lien hoan 4x6 khi Precheck dinh 418 act=2 + ghi nhan burned worker 90s, Clean-Reinit ALL chi quet may 3.87.12+"
+    "version": "2.3.13",
+    "releasedAt": "2026-12-13T16:06:37.771Z",
+    "downloadPath": "releases/client-patch-v2.3.13.zip",
+    "sizeBytes": 3093727,
+    "sha256": "26cc2211bc877d87b2abc57b71d66e703c3cfb6f9b31c4b1d17bad99f17f6a0e",
+    "notes": "Server v2.1.37 + Client v2.3.13: Khôi phục Auto Clean-Reinit tự động làm tươi shps-token theo lô 1-3 máy an toàn (0 crash Frida, fallback mở HomeActivity_ + 3-try verify shps-token), cắt bão gọi lặp 4x excludeHop và giảm TTL burned-worker xuống 30s"
   }
 }
