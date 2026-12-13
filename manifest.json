@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-12T16:43:19.848Z",
+  "updatedAt": "2026-12-13T04:00:35.677Z",
   "server": {
-    "version": "2.1.32",
-    "releasedAt": "2026-12-12T16:42:54.164Z",
-    "downloadPath": "releases/server-patch-v2.1.32.zip",
-    "sizeBytes": 1436942,
-    "sha256": "dcd5bd9972de93aab1997350d95d00501f8c0164d7c3552c4f4d04468e7e9409",
-    "notes": "Va Clean-Reinit 15s cho APK 3.87.12: mo qua LAUNCHER chuan (com.shopee.app.biz.home.ui.home.HomeActivity) sinh du 16KB SPHelper_sp_main.xml + sz_test (khac phuc loi HomeActivity_ treo tren 3.87.12), mac dinh ALL (lo 4 may)"
+    "version": "2.1.33",
+    "releasedAt": "2026-12-13T03:59:07.336Z",
+    "downloadPath": "releases/server-patch-v2.1.33.zip",
+    "sizeBytes": 1526609,
+    "sha256": "31bfe064f68805c7762ea02ad1a5a82e720da4afdf5b12bf9dab2e6be8b5142e",
+    "notes": "Khoa 3.87.12+ (khong tran may <3.87.12 khi warmup/ban), tuan tu hoa Frida attach/detach (chong crash Windows), tu dong Magisk DenyList + CleanReinit biz/text/precheck, act=2 resign cung worker, xac thuc 422/Base64URL/shared TLS va dong bo client-info"
   },
   "client": {
-    "version": "2.3.7",
-    "releasedAt": "2026-12-12T16:03:24.751Z",
-    "downloadPath": "releases/client-patch-v2.3.7.zip",
-    "sizeBytes": 3022282,
-    "sha256": "528ab862f8b7f5eecbde002563a85edd1d90c02638a41126a38e7480b89b3943",
-    "notes": "Khoa cung 100% force-stop/alb_418_rotate khi gap 418 (chi tam dung tai khoan, giu nguyen worker song + pacing 1200-1500ms), bo sung API/UI Lam sach & Khoi tao chuan 15s theo lo cho spetool.io.vn (/api/v1/pool/clean-reinit), chuan hoa supervisor-3199 va di tru SM-G955F"
+    "version": "2.3.8",
+    "releasedAt": "2026-12-13T03:59:36.276Z",
+    "downloadPath": "releases/client-patch-v2.3.8.zip",
+    "sizeBytes": 3060180,
+    "sha256": "06d687aea7ddf2f33dbbb9b8937addc8036f561e15b90ffc5f4798d2149218bd",
+    "notes": "Khoa 3.87.12+ (khong tran may <3.87.12 khi warmup/ban), tuan tu hoa Frida attach/detach (chong crash Windows), tu dong Magisk DenyList + CleanReinit biz/text/precheck, act=2 resign cung worker, xac thuc 422/Base64URL/shared TLS va dong bo client-info"
   }
 }
