@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-13T13:08:48.752Z",
+  "updatedAt": "2026-12-13T15:23:11.221Z",
   "server": {
-    "version": "2.1.35",
-    "releasedAt": "2026-12-13T13:07:51.392Z",
-    "downloadPath": "releases/server-patch-v2.1.35.zip",
-    "sizeBytes": 1487479,
-    "sha256": "ff233147042c12575235522e393c51f46cdeaa7a1e3eeee028b9247e8d427a11",
-    "notes": "Server v2.1.35 & Client v2.3.11: Tat Auto Clean-Reinit tu dot may & crash Frida 0xC0000409, mo luong overflow APK 3.86.40 song song 3.87.12 (cach ly <3.86), xoay may Precheck act=2, dong bo Client khach hang voi spetool.io.vn (HTTPS, chan Relay 418 dot IP server, dong bo report-alb)"
+    "version": "2.1.36",
+    "releasedAt": "2026-12-13T15:22:13.791Z",
+    "downloadPath": "releases/server-patch-v2.1.36.zip",
+    "sizeBytes": 1502041,
+    "sha256": "04097cdc052743c1d6c5cc444bbbb7475197433832d24b5c4955f0ede786de20",
+    "notes": "Server v2.1.36 & Client v2.3.12: Khoa cung APK >= 3.87.12 va cach ly may chua root/3.86.40 (0% pass), mo xoay may lien hoan 4x6 khi Precheck dinh 418 act=2 + ghi nhan burned worker 90s, Clean-Reinit ALL chi quet may 3.87.12+"
   },
   "client": {
-    "version": "2.3.11",
-    "releasedAt": "2026-12-13T13:08:09.402Z",
-    "downloadPath": "releases/client-patch-v2.3.11.zip",
-    "sizeBytes": 3108993,
-    "sha256": "b6105ce3f3d21234f1ffe694c56eb2672378f47f859eb065aeaf11ce06f64569",
-    "notes": "Server v2.1.35 & Client v2.3.11: Tat Auto Clean-Reinit tu dot may & crash Frida 0xC0000409, mo luong overflow APK 3.86.40 song song 3.87.12 (cach ly <3.86), xoay may Precheck act=2, dong bo Client khach hang voi spetool.io.vn (HTTPS, chan Relay 418 dot IP server, dong bo report-alb)"
+    "version": "2.3.12",
+    "releasedAt": "2026-12-13T15:22:33.191Z",
+    "downloadPath": "releases/client-patch-v2.3.12.zip",
+    "sizeBytes": 3084550,
+    "sha256": "53108a01caacb918c15cc63228c38fde60253b53e559527f9fb37e2686ce2b7d",
+    "notes": "Server v2.1.36 & Client v2.3.12: Khoa cung APK >= 3.87.12 va cach ly may chua root/3.86.40 (0% pass), mo xoay may lien hoan 4x6 khi Precheck dinh 418 act=2 + ghi nhan burned worker 90s, Clean-Reinit ALL chi quet may 3.87.12+"
   }
 }
