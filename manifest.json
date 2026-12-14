@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-14T16:42:34.174Z",
+  "updatedAt": "2026-12-14T16:49:41.752Z",
   "server": {
     "version": "2.1.39",
     "releasedAt": "2026-12-14T16:41:24.833Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.39 + Client v2.3.15: Rolling 35m/180-sign shps-token refresh, block old client_precheck stray pass from wiping softBurnWindow, Soft-Affinity 0ms Precheck failover, Winning-Worker Affinity Pool on spetool.io.vn & strict HTTPS maxRedirects=0"
   },
   "client": {
-    "version": "2.3.15",
-    "releasedAt": "2026-12-14T16:41:46.408Z",
-    "downloadPath": "releases/client-patch-v2.3.15.zip",
-    "sizeBytes": 3166752,
-    "sha256": "3700ef4f4417d344f9aef4095ac975dc420b35eeb8888175bd7c1b6e9f7e9cdb",
-    "notes": "Server v2.1.39 + Client v2.3.15: Rolling 35m/180-sign shps-token refresh, block old client_precheck stray pass from wiping softBurnWindow, Soft-Affinity 0ms Precheck failover, Winning-Worker Affinity Pool on spetool.io.vn & strict HTTPS maxRedirects=0"
+    "version": "2.3.16",
+    "releasedAt": "2026-12-14T16:49:00.857Z",
+    "downloadPath": "releases/client-patch-v2.3.16.zip",
+    "sizeBytes": 3128211,
+    "sha256": "d9d81ccb2e96762a88246baa03d191572134d2037d84b3bb82653a26b089aad7",
+    "notes": "Client v2.3.16: Winning-Worker Affinity Pool on spetool.io.vn (with cold-start exploration), VPN Kill-Switch EACCES zero-retry-burn hold guard, strict HTTPS auto-upgrade & maxRedirects=0"
   }
 }
