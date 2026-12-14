@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-14T21:04:39.931Z",
+  "updatedAt": "2026-12-14T22:17:40.145Z",
   "server": {
-    "version": "2.1.40",
-    "releasedAt": "2026-12-14T21:03:32.105Z",
-    "downloadPath": "releases/server-patch-v2.1.40.zip",
-    "sizeBytes": 1561546,
-    "sha256": "43b9048d6a8a557a3bc000ce0b0cd325839c3e1e25b2448bd770d1de52ba8a5f",
-    "notes": "Server v2.1.40 + Client v2.3.21: Tuần tự hóa Auto Clean-Reinit batchSize=1 và ngưỡng 90 phút/650 lượt ký chống ngắt Frida C++ trên spetool.io.vn; tăng độ chịu tải ký mã 45s + vượt 502/503 tự động + giữ video S3 0MB tải lại không báo lỗi mất kết nối máy chủ"
+    "version": "2.1.41",
+    "releasedAt": "2026-12-14T22:16:35.662Z",
+    "downloadPath": "releases/server-patch-v2.1.41.zip",
+    "sizeBytes": 1570890,
+    "sha256": "c3bf0aa6336c030ed6030091ee5e5ee2c55047c539f733bdd1228a18a1f2d646",
+    "notes": "Server v2.1.41 + Client v2.3.22: Khép kín băng chuyền Auto Clean-Reinit tự rửa sạch shps-token tuần tự 1 máy/lần (batchSize=1, chu kỳ 40 phút/280 lượt ký + khóa chống xóa mất lịch rửa + Watchdog tự cứu máy cháy >=3); từ chối tức thì WinPin trên máy đang cách ly & giữ máy thắng 200 OK ngay từ máy đầu tiên"
   },
   "client": {
-    "version": "2.3.21",
-    "releasedAt": "2026-12-14T21:03:54.686Z",
-    "downloadPath": "releases/client-patch-v2.3.21.zip",
-    "sizeBytes": 3126482,
-    "sha256": "efb31264f49dbcb1e64bf74deed148bd889f0ba06b04aff263d05c4501e1b975",
-    "notes": "Server v2.1.40 + Client v2.3.21: Tuần tự hóa Auto Clean-Reinit batchSize=1 và ngưỡng 90 phút/650 lượt ký chống ngắt Frida C++ trên spetool.io.vn; tăng độ chịu tải ký mã 45s + vượt 502/503 tự động + giữ video S3 0MB tải lại không báo lỗi mất kết nối máy chủ"
+    "version": "2.3.22",
+    "releasedAt": "2026-12-14T22:16:58.103Z",
+    "downloadPath": "releases/client-patch-v2.3.22.zip",
+    "sizeBytes": 3101335,
+    "sha256": "97320e9be8709982602963b6a818776133b31f75b55e635ea0bcaec9f0d12a5c",
+    "notes": "Server v2.1.41 + Client v2.3.22: Khép kín băng chuyền Auto Clean-Reinit tự rửa sạch shps-token tuần tự 1 máy/lần (batchSize=1, chu kỳ 40 phút/280 lượt ký + khóa chống xóa mất lịch rửa + Watchdog tự cứu máy cháy >=3); từ chối tức thì WinPin trên máy đang cách ly & giữ máy thắng 200 OK ngay từ máy đầu tiên"
   }
 }
