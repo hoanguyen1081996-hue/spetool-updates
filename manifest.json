@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-14T11:19:05.399Z",
+  "updatedAt": "2026-12-14T16:42:34.174Z",
   "server": {
-    "version": "2.1.38",
-    "releasedAt": "2026-12-14T11:17:57.378Z",
-    "downloadPath": "releases/server-patch-v2.1.38.zip",
-    "sizeBytes": 1550005,
-    "sha256": "7ce7b6fc8f3ed29f2bc16824bd47a4ab63e1b72f2211ec96d59545f412909153",
-    "notes": "Server v2.1.38 + Client v2.3.14: Tang toc ky ma thich ung theo hang doi (giam 3.5x thoi gian cho self-sign khi tai cao, bao toan AIMD 418) & tu lam moi phien shps-token qua 4h/1800 luot ky; triet tieu 100% luong Zombie sau Timeout, cache S3 MP4+MD5 som ngay sau upload (0MB tai lai khi retry), chong chay de 2 luong cung 1 task va tang toc dieu phoi 16 luong song song."
+    "version": "2.1.39",
+    "releasedAt": "2026-12-14T16:41:24.833Z",
+    "downloadPath": "releases/server-patch-v2.1.39.zip",
+    "sizeBytes": 1528732,
+    "sha256": "36bfc777ca5466d845a12a6816142650c2c26ee4ef421f6ff9e34c36c09d9645",
+    "notes": "Server v2.1.39 + Client v2.3.15: Rolling 35m/180-sign shps-token refresh, block old client_precheck stray pass from wiping softBurnWindow, Soft-Affinity 0ms Precheck failover, Winning-Worker Affinity Pool on spetool.io.vn & strict HTTPS maxRedirects=0"
   },
   "client": {
-    "version": "2.3.14",
-    "releasedAt": "2026-12-14T11:18:18.874Z",
-    "downloadPath": "releases/client-patch-v2.3.14.zip",
-    "sizeBytes": 3091924,
-    "sha256": "c6ed72077f16e4421d86cd12624a6bb1e6bcceda26abb3c08542da372c4be954",
-    "notes": "Server v2.1.38 + Client v2.3.14: Tang toc ky ma thich ung theo hang doi (giam 3.5x thoi gian cho self-sign khi tai cao, bao toan AIMD 418) & tu lam moi phien shps-token qua 4h/1800 luot ky; triet tieu 100% luong Zombie sau Timeout, cache S3 MP4+MD5 som ngay sau upload (0MB tai lai khi retry), chong chay de 2 luong cung 1 task va tang toc dieu phoi 16 luong song song."
+    "version": "2.3.15",
+    "releasedAt": "2026-12-14T16:41:46.408Z",
+    "downloadPath": "releases/client-patch-v2.3.15.zip",
+    "sizeBytes": 3166752,
+    "sha256": "3700ef4f4417d344f9aef4095ac975dc420b35eeb8888175bd7c1b6e9f7e9cdb",
+    "notes": "Server v2.1.39 + Client v2.3.15: Rolling 35m/180-sign shps-token refresh, block old client_precheck stray pass from wiping softBurnWindow, Soft-Affinity 0ms Precheck failover, Winning-Worker Affinity Pool on spetool.io.vn & strict HTTPS maxRedirects=0"
   }
 }
