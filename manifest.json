@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-13T16:07:19.309Z",
+  "updatedAt": "2026-12-14T11:19:05.399Z",
   "server": {
-    "version": "2.1.37",
-    "releasedAt": "2026-12-13T16:06:17.335Z",
-    "downloadPath": "releases/server-patch-v2.1.37.zip",
-    "sizeBytes": 1524899,
-    "sha256": "55234fb240a4450795d42d7db333caa55c32feb31c1d2584e44dc394f9b2a882",
-    "notes": "Server v2.1.37 + Client v2.3.13: Khôi phục Auto Clean-Reinit tự động làm tươi shps-token theo lô 1-3 máy an toàn (0 crash Frida, fallback mở HomeActivity_ + 3-try verify shps-token), cắt bão gọi lặp 4x excludeHop và giảm TTL burned-worker xuống 30s"
+    "version": "2.1.38",
+    "releasedAt": "2026-12-14T11:17:57.378Z",
+    "downloadPath": "releases/server-patch-v2.1.38.zip",
+    "sizeBytes": 1550005,
+    "sha256": "7ce7b6fc8f3ed29f2bc16824bd47a4ab63e1b72f2211ec96d59545f412909153",
+    "notes": "Server v2.1.38 + Client v2.3.14: Tang toc ky ma thich ung theo hang doi (giam 3.5x thoi gian cho self-sign khi tai cao, bao toan AIMD 418) & tu lam moi phien shps-token qua 4h/1800 luot ky; triet tieu 100% luong Zombie sau Timeout, cache S3 MP4+MD5 som ngay sau upload (0MB tai lai khi retry), chong chay de 2 luong cung 1 task va tang toc dieu phoi 16 luong song song."
   },
   "client": {
-    "version": "2.3.13",
-    "releasedAt": "2026-12-13T16:06:37.771Z",
-    "downloadPath": "releases/client-patch-v2.3.13.zip",
-    "sizeBytes": 3093727,
-    "sha256": "26cc2211bc877d87b2abc57b71d66e703c3cfb6f9b31c4b1d17bad99f17f6a0e",
-    "notes": "Server v2.1.37 + Client v2.3.13: Khôi phục Auto Clean-Reinit tự động làm tươi shps-token theo lô 1-3 máy an toàn (0 crash Frida, fallback mở HomeActivity_ + 3-try verify shps-token), cắt bão gọi lặp 4x excludeHop và giảm TTL burned-worker xuống 30s"
+    "version": "2.3.14",
+    "releasedAt": "2026-12-14T11:18:18.874Z",
+    "downloadPath": "releases/client-patch-v2.3.14.zip",
+    "sizeBytes": 3091924,
+    "sha256": "c6ed72077f16e4421d86cd12624a6bb1e6bcceda26abb3c08542da372c4be954",
+    "notes": "Server v2.1.38 + Client v2.3.14: Tang toc ky ma thich ung theo hang doi (giam 3.5x thoi gian cho self-sign khi tai cao, bao toan AIMD 418) & tu lam moi phien shps-token qua 4h/1800 luot ky; triet tieu 100% luong Zombie sau Timeout, cache S3 MP4+MD5 som ngay sau upload (0MB tai lai khi retry), chong chay de 2 luong cung 1 task va tang toc dieu phoi 16 luong song song."
   }
 }
