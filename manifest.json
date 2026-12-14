@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-14T20:15:13.428Z",
+  "updatedAt": "2026-12-14T20:26:23.652Z",
   "server": {
     "version": "2.1.39",
     "releasedAt": "2026-12-14T16:41:24.833Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.39 + Client v2.3.15: Rolling 35m/180-sign shps-token refresh, block old client_precheck stray pass from wiping softBurnWindow, Soft-Affinity 0ms Precheck failover, Winning-Worker Affinity Pool on spetool.io.vn & strict HTTPS maxRedirects=0"
   },
   "client": {
-    "version": "2.3.19",
-    "releasedAt": "2026-12-14T20:14:27.179Z",
-    "downloadPath": "releases/client-patch-v2.3.19.zip",
-    "sizeBytes": 3078380,
-    "sha256": "03c14d0af4c72979e9f3bcefb6a442d43cea58887e4feb3785894df4208b93c2",
-    "notes": "Client v2.3.19: Pre-flight 0.35s expired-cookie shield (sv user/detail code=100000 + mall error=19) before S3 upload, full 24-thread x 5-part S3 fiber throughput, SQLITE_BUSY auto-retry & negative LAN discovery cache"
+    "version": "2.3.20",
+    "releasedAt": "2026-12-14T20:25:30.925Z",
+    "downloadPath": "releases/client-patch-v2.3.20.zip",
+    "sizeBytes": 3096013,
+    "sha256": "35b5c814ec1676633a73f2efa1d8c19b3064e2608b408d24c378acdd10391a6c",
+    "notes": "Client v2.3.20: Winning-Worker strictPin fast-lane (_pinQueue 8s vs 20s waitQueue on spetool.io.vn), 0ms async report-alb (saves 11-26s per 418), pre-flight 0.35s expired-cookie shield, 10x4 S3 fiber pipeline & SQLITE_BUSY retry"
   }
 }
