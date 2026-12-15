@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T17:30:09.362Z",
+  "updatedAt": "2026-12-15T17:49:16.741Z",
   "server": {
-    "version": "2.1.47",
-    "releasedAt": "2026-12-15T17:18:45.730Z",
-    "downloadPath": "releases/server-patch-v2.1.47.zip",
-    "sizeBytes": 1639838,
-    "sha256": "67be4410a2cf5f352b5361ee58938bffc9242299368c412e87433cc6c01a2ff2",
-    "notes": "Server v2.1.47: Xoay cong TCP forward dong (27400..28999) cho may ADB 5038+ sau Clean-Reinit va Frida restart (0% crash C++, chong tut may OFFLINE) + xoa som co softBurn truoc khi mo waitQueue."
+    "version": "2.1.48",
+    "releasedAt": "2026-12-15T17:48:17.059Z",
+    "downloadPath": "releases/server-patch-v2.1.48.zip",
+    "sizeBytes": 1614497,
+    "sha256": "4dace0e1b51c730f3b701810a185f86b79334bc20b3bb5a99c573a45583f8521",
+    "notes": "Server v2.1.48 + Client v2.3.25: Khoa cung 0% Tier-3 softBurnedWorkers (triet tieu song 418 phut thu 5), lam moi chu dong lech pha 42..66 luot ky/may, rut ngan Clean-Reinit xuong ~24s/may, giu cong forward 5038 co dinh + timeout DeviceManager 5s, va fast queue-hold 18s (0 tru retry_count)."
   },
   "client": {
-    "version": "2.3.24",
-    "releasedAt": "2026-12-15T17:29:27.801Z",
-    "downloadPath": "releases/client-patch-v2.3.24.zip",
-    "sizeBytes": 3151695,
-    "sha256": "08760147921bf0586c9185bd97c75074956d99a73422a977ca6ca9ee26625c5f",
-    "notes": "Client v2.3.24: Tang toc upload full cong suat (gioi han excludedWorkers HTTP <=10 may 418 moi nhat, TTL thich ung 35s/75s/300s, tu xa danh sach burn khi 503/429), dong bo X-Sp-A ve SHPSSDK, va tach rieng tai khoan bi khoa MFR (act=3/422)."
+    "version": "2.3.25",
+    "releasedAt": "2026-12-15T17:48:37.868Z",
+    "downloadPath": "releases/client-patch-v2.3.25.zip",
+    "sizeBytes": 3150439,
+    "sha256": "c52458195ab48742952c318118935c46522fa17cddd0563b6cf5d040cce9b8de",
+    "notes": "Server v2.1.48 + Client v2.3.25: Khoa cung 0% Tier-3 softBurnedWorkers (triet tieu song 418 phut thu 5), lam moi chu dong lech pha 42..66 luot ky/may, rut ngan Clean-Reinit xuong ~24s/may, giu cong forward 5038 co dinh + timeout DeviceManager 5s, va fast queue-hold 18s (0 tru retry_count)."
   }
 }
