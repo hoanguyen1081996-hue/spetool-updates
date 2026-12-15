@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T16:41:24.403Z",
+  "updatedAt": "2026-12-15T17:19:07.648Z",
   "server": {
-    "version": "2.1.46",
-    "releasedAt": "2026-12-15T16:41:00.788Z",
-    "downloadPath": "releases/server-patch-v2.1.46.zip",
-    "sizeBytes": 1693677,
-    "sha256": "4e1801f774816bca5bf8c9a07a283044cab5095f08076550fe8bbc3c97fa9e46",
-    "notes": "Server v2.1.46: Xóa dứt điểm kẹt hàng đợi queueLength=144 khi 26 máy IDLE (mở khóa ngay khi hết TTL softBurn, dọn 0ms request zombie khi client ngắt kết nối qua res.on(close), làn nhanh strictPin cho CreatePost, sàn chống tê liệt >=6 máy ký liên tục và không tính abort/probe vào bộ đếm Fail)"
+    "version": "2.1.47",
+    "releasedAt": "2026-12-15T17:18:45.730Z",
+    "downloadPath": "releases/server-patch-v2.1.47.zip",
+    "sizeBytes": 1639838,
+    "sha256": "67be4410a2cf5f352b5361ee58938bffc9242299368c412e87433cc6c01a2ff2",
+    "notes": "Server v2.1.47: Xoay cong TCP forward dong (27400..28999) cho may ADB 5038+ sau Clean-Reinit va Frida restart (0% crash C++, chong tut may OFFLINE) + xoa som co softBurn truoc khi mo waitQueue."
   },
   "client": {
     "version": "2.3.23",
