@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T17:19:07.648Z",
+  "updatedAt": "2026-12-15T17:30:09.362Z",
   "server": {
     "version": "2.1.47",
     "releasedAt": "2026-12-15T17:18:45.730Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.1.47: Xoay cong TCP forward dong (27400..28999) cho may ADB 5038+ sau Clean-Reinit va Frida restart (0% crash C++, chong tut may OFFLINE) + xoa som co softBurn truoc khi mo waitQueue."
   },
   "client": {
-    "version": "2.3.23",
-    "releasedAt": "2026-12-15T10:36:05.680Z",
-    "downloadPath": "releases/client-patch-v2.3.23.zip",
-    "sizeBytes": 3143957,
-    "sha256": "4c20d747d3a0e7786bc74d620d1ccd0165a188ac922d2791daecacd81602bec6",
-    "notes": "Server v2.1.42 + Client v2.3.23: Khắc phục dứt điểm treo băng chuyền Auto Clean-Reinit do adb.exe/frida-server giữ pipe stdout trên Windows (hard-timeout taskkill /T /F + đóng </dev/null + trần 85s/máy); chuyển lưu nền api_keys.json sang async libuv fsync 0ms nghẽn Event Loop; chặn lọt lỗi StrictPin xuống Server Relay"
+    "version": "2.3.24",
+    "releasedAt": "2026-12-15T17:29:27.801Z",
+    "downloadPath": "releases/client-patch-v2.3.24.zip",
+    "sizeBytes": 3151695,
+    "sha256": "08760147921bf0586c9185bd97c75074956d99a73422a977ca6ca9ee26625c5f",
+    "notes": "Client v2.3.24: Tang toc upload full cong suat (gioi han excludedWorkers HTTP <=10 may 418 moi nhat, TTL thich ung 35s/75s/300s, tu xa danh sach burn khi 503/429), dong bo X-Sp-A ve SHPSSDK, va tach rieng tai khoan bi khoa MFR (act=3/422)."
   }
 }
