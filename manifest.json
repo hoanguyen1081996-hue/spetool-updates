@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T14:41:38.298Z",
+  "updatedAt": "2026-12-15T15:25:50.902Z",
   "server": {
-    "version": "2.1.43",
-    "releasedAt": "2026-12-15T14:41:16.591Z",
-    "downloadPath": "releases/server-patch-v2.1.43.zip",
-    "sizeBytes": 1613638,
-    "sha256": "892c890244a0bc5b644b59e1dfb5366f7d8ad802bf7ed57688e06646b78fa22c",
-    "notes": "Server v2.1.43: Chặn cấp phát lại máy burned (Tier 3 softBurnedWorkers) trước khi cleanAndReinitDevices làm mới xong phiên; ưu tiên đưa máy burned lên đầu hàng đợi Auto Clean-Reinit không đánh rơi khi chờ cooldown; nhận đồng bộ header phản hồi X-Sp-A vào SHPSSDK.updateRequestCfg + notifyResponse kèm kiểm tra biên HTTPS Shopee"
+    "version": "2.1.44",
+    "releasedAt": "2026-12-15T15:25:30.374Z",
+    "downloadPath": "releases/server-patch-v2.1.44.zip",
+    "sizeBytes": 1603342,
+    "sha256": "4f79fbd4ddc9156883dd679b01c5f1b98d791c7b9530e4999c3c52719c60cccb",
+    "notes": "Server v2.1.44: Chặn act=3 MFR & 1 khách proxy xoay làm khóa oan dàn máy đa khách (xác thực grant lượt ký + trần <=3 máy/khách đơn lẻ), đồng bộ ngưỡng dọn phiên ngay khi cách ly (>=2) và mở Auto Clean-Reinit ADB song song batchSize=4 + khóa tuần tự attach Frida"
   },
   "client": {
     "version": "2.3.23",
