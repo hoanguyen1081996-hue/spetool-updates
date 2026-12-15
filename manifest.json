@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T15:59:14.699Z",
+  "updatedAt": "2026-12-15T16:41:24.403Z",
   "server": {
-    "version": "2.1.45",
-    "releasedAt": "2026-12-15T15:58:52.295Z",
-    "downloadPath": "releases/server-patch-v2.1.45.zip",
-    "sizeBytes": 1618649,
-    "sha256": "9f302d3a214ace933ea1257cf33cdc7ff87d70e61ca1caaac1a09c93261f7a50",
-    "notes": "Server v2.1.45: Khóa lại batchSize=1 trong Auto Clean-Reinit chống sập Frida C++ HTTP 502 & rớt máy USB (giữ full 27-30 máy online), gỡ trần 3 máy để dọn hết máy phiên cũ, bảo vệ máy vừa rửa sạch 60s trước proxy bẩn khách ngoài và chặn trả lại máy nằm trong excludeWorkerId"
+    "version": "2.1.46",
+    "releasedAt": "2026-12-15T16:41:00.788Z",
+    "downloadPath": "releases/server-patch-v2.1.46.zip",
+    "sizeBytes": 1693677,
+    "sha256": "4e1801f774816bca5bf8c9a07a283044cab5095f08076550fe8bbc3c97fa9e46",
+    "notes": "Server v2.1.46: Xóa dứt điểm kẹt hàng đợi queueLength=144 khi 26 máy IDLE (mở khóa ngay khi hết TTL softBurn, dọn 0ms request zombie khi client ngắt kết nối qua res.on(close), làn nhanh strictPin cho CreatePost, sàn chống tê liệt >=6 máy ký liên tục và không tính abort/probe vào bộ đếm Fail)"
   },
   "client": {
     "version": "2.3.23",
