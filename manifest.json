@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-14T22:17:40.145Z",
+  "updatedAt": "2026-12-15T10:36:53.566Z",
   "server": {
-    "version": "2.1.41",
-    "releasedAt": "2026-12-14T22:16:35.662Z",
-    "downloadPath": "releases/server-patch-v2.1.41.zip",
-    "sizeBytes": 1570890,
-    "sha256": "c3bf0aa6336c030ed6030091ee5e5ee2c55047c539f733bdd1228a18a1f2d646",
-    "notes": "Server v2.1.41 + Client v2.3.22: Khép kín băng chuyền Auto Clean-Reinit tự rửa sạch shps-token tuần tự 1 máy/lần (batchSize=1, chu kỳ 40 phút/280 lượt ký + khóa chống xóa mất lịch rửa + Watchdog tự cứu máy cháy >=3); từ chối tức thì WinPin trên máy đang cách ly & giữ máy thắng 200 OK ngay từ máy đầu tiên"
+    "version": "2.1.42",
+    "releasedAt": "2026-12-15T10:35:43.363Z",
+    "downloadPath": "releases/server-patch-v2.1.42.zip",
+    "sizeBytes": 1576946,
+    "sha256": "5e959b63228d245eb560e51dbef50bcd1bcaf0e2f44edf415841f6d1b4ba6248",
+    "notes": "Server v2.1.42 + Client v2.3.23: Khắc phục dứt điểm treo băng chuyền Auto Clean-Reinit do adb.exe/frida-server giữ pipe stdout trên Windows (hard-timeout taskkill /T /F + đóng </dev/null + trần 85s/máy); chuyển lưu nền api_keys.json sang async libuv fsync 0ms nghẽn Event Loop; chặn lọt lỗi StrictPin xuống Server Relay"
   },
   "client": {
-    "version": "2.3.22",
-    "releasedAt": "2026-12-14T22:16:58.103Z",
-    "downloadPath": "releases/client-patch-v2.3.22.zip",
-    "sizeBytes": 3101335,
-    "sha256": "97320e9be8709982602963b6a818776133b31f75b55e635ea0bcaec9f0d12a5c",
-    "notes": "Server v2.1.41 + Client v2.3.22: Khép kín băng chuyền Auto Clean-Reinit tự rửa sạch shps-token tuần tự 1 máy/lần (batchSize=1, chu kỳ 40 phút/280 lượt ký + khóa chống xóa mất lịch rửa + Watchdog tự cứu máy cháy >=3); từ chối tức thì WinPin trên máy đang cách ly & giữ máy thắng 200 OK ngay từ máy đầu tiên"
+    "version": "2.3.23",
+    "releasedAt": "2026-12-15T10:36:05.680Z",
+    "downloadPath": "releases/client-patch-v2.3.23.zip",
+    "sizeBytes": 3143957,
+    "sha256": "4c20d747d3a0e7786bc74d620d1ccd0165a188ac922d2791daecacd81602bec6",
+    "notes": "Server v2.1.42 + Client v2.3.23: Khắc phục dứt điểm treo băng chuyền Auto Clean-Reinit do adb.exe/frida-server giữ pipe stdout trên Windows (hard-timeout taskkill /T /F + đóng </dev/null + trần 85s/máy); chuyển lưu nền api_keys.json sang async libuv fsync 0ms nghẽn Event Loop; chặn lọt lỗi StrictPin xuống Server Relay"
   }
 }
