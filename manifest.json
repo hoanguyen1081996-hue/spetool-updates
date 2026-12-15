@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T10:36:53.566Z",
+  "updatedAt": "2026-12-15T14:41:38.298Z",
   "server": {
-    "version": "2.1.42",
-    "releasedAt": "2026-12-15T10:35:43.363Z",
-    "downloadPath": "releases/server-patch-v2.1.42.zip",
-    "sizeBytes": 1576946,
-    "sha256": "5e959b63228d245eb560e51dbef50bcd1bcaf0e2f44edf415841f6d1b4ba6248",
-    "notes": "Server v2.1.42 + Client v2.3.23: Khắc phục dứt điểm treo băng chuyền Auto Clean-Reinit do adb.exe/frida-server giữ pipe stdout trên Windows (hard-timeout taskkill /T /F + đóng </dev/null + trần 85s/máy); chuyển lưu nền api_keys.json sang async libuv fsync 0ms nghẽn Event Loop; chặn lọt lỗi StrictPin xuống Server Relay"
+    "version": "2.1.43",
+    "releasedAt": "2026-12-15T14:41:16.591Z",
+    "downloadPath": "releases/server-patch-v2.1.43.zip",
+    "sizeBytes": 1613638,
+    "sha256": "892c890244a0bc5b644b59e1dfb5366f7d8ad802bf7ed57688e06646b78fa22c",
+    "notes": "Server v2.1.43: Chặn cấp phát lại máy burned (Tier 3 softBurnedWorkers) trước khi cleanAndReinitDevices làm mới xong phiên; ưu tiên đưa máy burned lên đầu hàng đợi Auto Clean-Reinit không đánh rơi khi chờ cooldown; nhận đồng bộ header phản hồi X-Sp-A vào SHPSSDK.updateRequestCfg + notifyResponse kèm kiểm tra biên HTTPS Shopee"
   },
   "client": {
     "version": "2.3.23",
