@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-15T17:49:16.741Z",
+  "updatedAt": "2026-12-16T00:17:30.689Z",
   "server": {
-    "version": "2.1.48",
-    "releasedAt": "2026-12-15T17:48:17.059Z",
-    "downloadPath": "releases/server-patch-v2.1.48.zip",
-    "sizeBytes": 1614497,
-    "sha256": "4dace0e1b51c730f3b701810a185f86b79334bc20b3bb5a99c573a45583f8521",
-    "notes": "Server v2.1.48 + Client v2.3.25: Khoa cung 0% Tier-3 softBurnedWorkers (triet tieu song 418 phut thu 5), lam moi chu dong lech pha 42..66 luot ky/may, rut ngan Clean-Reinit xuong ~24s/may, giu cong forward 5038 co dinh + timeout DeviceManager 5s, va fast queue-hold 18s (0 tru retry_count)."
+    "version": "2.1.49",
+    "releasedAt": "2026-12-16T00:17:08.293Z",
+    "downloadPath": "releases/server-patch-v2.1.49.zip",
+    "sizeBytes": 1684170,
+    "sha256": "dd51644443a40856935a2066533281b879b35d8c590a60fa0f66129990c7a814",
+    "notes": "Server v2.1.49: Mở băng chuyền rửa FIFO 2-3 làn lệch pha 3.5s phân tán theo Box ADB (5037/5038+), khóa bảo vệ nhịp nghỉ 1200-1500ms khi thiếu máy sạch (<8 máy), xóa grant phiên cũ sau pm clear & chống 1 khách xoay proxy bẩn khóa máy mới rửa"
   },
   "client": {
     "version": "2.3.25",
