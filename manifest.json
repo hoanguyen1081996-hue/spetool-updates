@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-16T00:17:30.689Z",
+  "updatedAt": "2026-12-16T09:48:45.473Z",
   "server": {
-    "version": "2.1.49",
-    "releasedAt": "2026-12-16T00:17:08.293Z",
-    "downloadPath": "releases/server-patch-v2.1.49.zip",
-    "sizeBytes": 1684170,
-    "sha256": "dd51644443a40856935a2066533281b879b35d8c590a60fa0f66129990c7a814",
-    "notes": "Server v2.1.49: Mở băng chuyền rửa FIFO 2-3 làn lệch pha 3.5s phân tán theo Box ADB (5037/5038+), khóa bảo vệ nhịp nghỉ 1200-1500ms khi thiếu máy sạch (<8 máy), xóa grant phiên cũ sau pm clear & chống 1 khách xoay proxy bẩn khóa máy mới rửa"
+    "version": "2.1.50",
+    "releasedAt": "2026-12-16T09:47:42.387Z",
+    "downloadPath": "releases/server-patch-v2.1.50.zip",
+    "sizeBytes": 1644609,
+    "sha256": "b842b7b0a3a3f1065bc6d97bbef94d46df6adcd379370baa5ab5ba5c6cfce43e",
+    "notes": "Server v2.1.50 + Client v2.3.26: Mở tối đa thông lượng 100k-150k video/ngày — xóa tự khóa +300s sau pm clear, nâng chu kỳ 240..360 lượt ký giữ 30+ máy online (batchSize=1), mở Zero-Blackout chống đứng busy=0 + burst 180ms, Precheck softAffinity 0ms failover, Client mở 64 luồng upload / 24 luồng S3 & trần 6 máy exclude HTTP"
   },
   "client": {
-    "version": "2.3.25",
-    "releasedAt": "2026-12-15T17:48:37.868Z",
-    "downloadPath": "releases/client-patch-v2.3.25.zip",
-    "sizeBytes": 3150439,
-    "sha256": "c52458195ab48742952c318118935c46522fa17cddd0563b6cf5d040cce9b8de",
-    "notes": "Server v2.1.48 + Client v2.3.25: Khoa cung 0% Tier-3 softBurnedWorkers (triet tieu song 418 phut thu 5), lam moi chu dong lech pha 42..66 luot ky/may, rut ngan Clean-Reinit xuong ~24s/may, giu cong forward 5038 co dinh + timeout DeviceManager 5s, va fast queue-hold 18s (0 tru retry_count)."
+    "version": "2.3.26",
+    "releasedAt": "2026-12-16T09:48:04.601Z",
+    "downloadPath": "releases/client-patch-v2.3.26.zip",
+    "sizeBytes": 3164771,
+    "sha256": "f2d3b666cde26a4847f25ddfb422cece2627284345b597dfd8660a7b029d98b8",
+    "notes": "Server v2.1.50 + Client v2.3.26: Mở tối đa thông lượng 100k-150k video/ngày — xóa tự khóa +300s sau pm clear, nâng chu kỳ 240..360 lượt ký giữ 30+ máy online (batchSize=1), mở Zero-Blackout chống đứng busy=0 + burst 180ms, Precheck softAffinity 0ms failover, Client mở 64 luồng upload / 24 luồng S3 & trần 6 máy exclude HTTP"
   }
 }
