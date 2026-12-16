@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-16T14:09:47.067Z",
+  "updatedAt": "2026-12-16T15:14:17.357Z",
   "server": {
-    "version": "2.1.51",
-    "releasedAt": "2026-12-16T14:08:40.397Z",
-    "downloadPath": "releases/server-patch-v2.1.51.zip",
-    "sizeBytes": 1651884,
-    "sha256": "d50312c3d88843e0abf073c79a1c33ac11a060f749d85a5e075be08a7192e25a",
-    "notes": "Server v2.1.51 + Client v2.3.27 (Giai đoạn 1): Dập triệt để crash-loop khởi động (maxInFlight=2x online, 503 POOL_INITIALIZING, ATTACH_BATCH_SIZE=2, _detachWorkerSafe 4000ms, chặn rửa khi isInitializing), giữ 4 vá tốt v2.1.50 (12.5s warmup, reset riskTokenDegraded, xóa tự khóa +300s, Precheck softAffinity), khôi phục khóa 0% Tier-3 + rút ngắn 5-7s WiFi/Clock khi rửa máy & cân bằng Client 20 luồng / 24 exclude"
+    "version": "2.2.0",
+    "releasedAt": "2026-12-16T15:13:54.909Z",
+    "downloadPath": "releases/server-patch-v2.2.0.zip",
+    "sizeBytes": 1799617,
+    "sha256": "66b083af8b9bed286cab214d7c11387f200f225f0502719a72d000b756c6609f",
+    "notes": "Server v2.2.0 (Giai đoạn 2 - Kiến trúc Đa Tiến Trình 4 Shard Độc Lập): Tách Gateway HTTP 3099 (0% require frida, 0% sập toàn cụm) + tự động chia 33 máy thành 4 tiến trình Shard độc lập (4 làn Auto Clean-Reinit song song 8-9 máy/phút -> trần 216k-288k video/ngày), định tuyến Consistent SPC_U Hashing trên /post/precheck, Failover 0ms giữa các Shard & tự hồi phục cô lập từng Shard"
   },
   "client": {
     "version": "2.3.27",
