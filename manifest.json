@@ -1,21 +1,21 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-16T09:48:45.473Z",
+  "updatedAt": "2026-12-16T14:09:47.067Z",
   "server": {
-    "version": "2.1.50",
-    "releasedAt": "2026-12-16T09:47:42.387Z",
-    "downloadPath": "releases/server-patch-v2.1.50.zip",
-    "sizeBytes": 1644609,
-    "sha256": "b842b7b0a3a3f1065bc6d97bbef94d46df6adcd379370baa5ab5ba5c6cfce43e",
-    "notes": "Server v2.1.50 + Client v2.3.26: Mở tối đa thông lượng 100k-150k video/ngày — xóa tự khóa +300s sau pm clear, nâng chu kỳ 240..360 lượt ký giữ 30+ máy online (batchSize=1), mở Zero-Blackout chống đứng busy=0 + burst 180ms, Precheck softAffinity 0ms failover, Client mở 64 luồng upload / 24 luồng S3 & trần 6 máy exclude HTTP"
+    "version": "2.1.51",
+    "releasedAt": "2026-12-16T14:08:40.397Z",
+    "downloadPath": "releases/server-patch-v2.1.51.zip",
+    "sizeBytes": 1651884,
+    "sha256": "d50312c3d88843e0abf073c79a1c33ac11a060f749d85a5e075be08a7192e25a",
+    "notes": "Server v2.1.51 + Client v2.3.27 (Giai đoạn 1): Dập triệt để crash-loop khởi động (maxInFlight=2x online, 503 POOL_INITIALIZING, ATTACH_BATCH_SIZE=2, _detachWorkerSafe 4000ms, chặn rửa khi isInitializing), giữ 4 vá tốt v2.1.50 (12.5s warmup, reset riskTokenDegraded, xóa tự khóa +300s, Precheck softAffinity), khôi phục khóa 0% Tier-3 + rút ngắn 5-7s WiFi/Clock khi rửa máy & cân bằng Client 20 luồng / 24 exclude"
   },
   "client": {
-    "version": "2.3.26",
-    "releasedAt": "2026-12-16T09:48:04.601Z",
-    "downloadPath": "releases/client-patch-v2.3.26.zip",
-    "sizeBytes": 3164771,
-    "sha256": "f2d3b666cde26a4847f25ddfb422cece2627284345b597dfd8660a7b029d98b8",
-    "notes": "Server v2.1.50 + Client v2.3.26: Mở tối đa thông lượng 100k-150k video/ngày — xóa tự khóa +300s sau pm clear, nâng chu kỳ 240..360 lượt ký giữ 30+ máy online (batchSize=1), mở Zero-Blackout chống đứng busy=0 + burst 180ms, Precheck softAffinity 0ms failover, Client mở 64 luồng upload / 24 luồng S3 & trần 6 máy exclude HTTP"
+    "version": "2.3.27",
+    "releasedAt": "2026-12-16T14:09:03.917Z",
+    "downloadPath": "releases/client-patch-v2.3.27.zip",
+    "sizeBytes": 3204212,
+    "sha256": "1d8fd6563ef9fc9b012706d4801d822ff2977d7180ccc8573924bb975d2ea131",
+    "notes": "Server v2.1.51 + Client v2.3.27 (Giai đoạn 1): Dập triệt để crash-loop khởi động (maxInFlight=2x online, 503 POOL_INITIALIZING, ATTACH_BATCH_SIZE=2, _detachWorkerSafe 4000ms, chặn rửa khi isInitializing), giữ 4 vá tốt v2.1.50 (12.5s warmup, reset riskTokenDegraded, xóa tự khóa +300s, Precheck softAffinity), khôi phục khóa 0% Tier-3 + rút ngắn 5-7s WiFi/Clock khi rửa máy & cân bằng Client 20 luồng / 24 exclude"
   }
 }
