@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-16T15:14:17.357Z",
+  "updatedAt": "2026-12-17T03:51:31.021Z",
   "server": {
-    "version": "2.2.0",
-    "releasedAt": "2026-12-16T15:13:54.909Z",
-    "downloadPath": "releases/server-patch-v2.2.0.zip",
-    "sizeBytes": 1799617,
-    "sha256": "66b083af8b9bed286cab214d7c11387f200f225f0502719a72d000b756c6609f",
-    "notes": "Server v2.2.0 (Giai đoạn 2 - Kiến trúc Đa Tiến Trình 4 Shard Độc Lập): Tách Gateway HTTP 3099 (0% require frida, 0% sập toàn cụm) + tự động chia 33 máy thành 4 tiến trình Shard độc lập (4 làn Auto Clean-Reinit song song 8-9 máy/phút -> trần 216k-288k video/ngày), định tuyến Consistent SPC_U Hashing trên /post/precheck, Failover 0ms giữa các Shard & tự hồi phục cô lập từng Shard"
+    "version": "2.2.1",
+    "releasedAt": "2026-12-17T03:51:05.282Z",
+    "downloadPath": "releases/server-patch-v2.2.1.zip",
+    "sizeBytes": 1826894,
+    "sha256": "91c7de7af00f6a1a67d0cc66d0c2cb47d576580b9d6e20f04912745f4a059f41",
+    "notes": "Server v2.2.1: Xử lý dứt điểm máy zombie lỗi ký RPC liên tiếp (>=5 lần) bằng cách ly 6m + đưa thẳng vào Auto Clean-Reinit ưu tiên tự hồi phục sạch; loại máy degraded/zombie khỏi cleanOnline trong shardWorker và thêm per-shard inFlight overload penalty chống dồn tải lên Shard 1 máy sạch"
   },
   "client": {
     "version": "2.3.27",
