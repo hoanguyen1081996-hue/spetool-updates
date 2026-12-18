@@ -1,14 +1,14 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-17T10:47:25.068Z",
+  "updatedAt": "2026-12-18T16:22:35.926Z",
   "server": {
-    "version": "2.2.2",
-    "releasedAt": "2026-12-17T10:46:59.634Z",
-    "downloadPath": "releases/server-patch-v2.2.2.zip",
-    "sizeBytes": 1846601,
-    "sha256": "5ad9074d7825d2544d63e8ef1cd8e3291ce53043a280b06187c40b93f1d619d0",
-    "notes": "Server v2.2.2: Vá 3 lỗi nghiêm trọng trong kiến trúc 4-Shard: (1) lọc bỏ shard usableClean=0 khi forbidSoftBurned=true và không để overloadPenalty đảo ngược đẩy request vào shard chết giam 18s; (2) gỡ deadlock autoCleanQueue cho máy zombie RPC (nhận diện trong _isWorkerPreCleanBurned, hạ ngưỡng sàn 4 & clean<8 theo quy mô Shard, Watchdog 15s tự kích lại drain khi queue>0); (3) thêm offset cổng TCP adb forward theo chỉ số Shard (27101+shardIdx*64, 27400+shardIdx*400) chống đụng cổng trên ADB 5038+"
+    "version": "2.2.3",
+    "releasedAt": "2026-12-18T16:22:12.182Z",
+    "downloadPath": "releases/server-patch-v2.2.3.zip",
+    "sizeBytes": 1816580,
+    "sha256": "2af3b649cbfe961e89fe0973dab97196e18a56ece82d34e3c1d168a6ded181e0",
+    "notes": "Server v2.2.3: Chặn 100% lỗi các Shard tranh nhau adb forward / frida trên máy của Shard khác (lọc _isExcludedDevice trong getEnumeratedDevices); bật tự động quét hot-plug ADB mỗi 30s (_rescanForNewDevices + /internal/allow-serial) tự nạp các máy cắm lại/lên muộn không cần restart; nâng chịu lỗi _pollShard lên 3 nhịp liên tiếp (8s) chống hạ healthy oan khi đang attach Frida"
   },
   "client": {
     "version": "2.3.27",
