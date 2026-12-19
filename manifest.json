@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-18T17:52:51.445Z",
+  "updatedAt": "2026-12-19T05:00:07.075Z",
   "server": {
     "version": "2.2.4",
     "releasedAt": "2026-12-18T17:52:28.318Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.2.4: Chấm dứt triệt để vòng lặp EADDRINUSE 127.0.0.1:3111..3113 sau OTA restart / Làm mới Pool: gắn cờ shard.stopped + kiểm tra this.shards.includes(shard) trong child.on('exit') để shard cũ không tự hồi sinh, await taskkill /F /T trong _stopAllShardsOnly và tự dọn tiến trình shardWorker.js mồ côi giữ cổng trước khi spawn & khi exit code 99"
   },
   "client": {
-    "version": "2.3.27",
-    "releasedAt": "2026-12-16T14:09:03.917Z",
-    "downloadPath": "releases/client-patch-v2.3.27.zip",
-    "sizeBytes": 3204212,
-    "sha256": "1d8fd6563ef9fc9b012706d4801d822ff2977d7180ccc8573924bb975d2ea131",
-    "notes": "Server v2.1.51 + Client v2.3.27 (Giai đoạn 1): Dập triệt để crash-loop khởi động (maxInFlight=2x online, 503 POOL_INITIALIZING, ATTACH_BATCH_SIZE=2, _detachWorkerSafe 4000ms, chặn rửa khi isInitializing), giữ 4 vá tốt v2.1.50 (12.5s warmup, reset riskTokenDegraded, xóa tự khóa +300s, Precheck softAffinity), khôi phục khóa 0% Tier-3 + rút ngắn 5-7s WiFi/Clock khi rửa máy & cân bằng Client 20 luồng / 24 exclude"
+    "version": "2.3.28",
+    "releasedAt": "2026-12-19T04:59:23.916Z",
+    "downloadPath": "releases/client-patch-v2.3.28.zip",
+    "sizeBytes": 3108245,
+    "sha256": "44579ebec637c922e6b50ae8956224a5645d7d828e04e4d8a3eedc6e6be042dc",
+    "notes": "Client v2.3.28: Sửa triệt để lỗi HTTP 418 (90309999) khi cào video Reup (timeline/me, timeline/single): giữ đầy đủ bộ header chống act=2 (shps-token, af-ac-enc-sz-token, af-ac-enc-dat, x-sap-sec) trong buildReupGetHeaders, bật forbidSoftBurned=true, tạo TLS session mới sạch cho mỗi lượt thử và xoay tối đa 5 máy sạch qua excludeWorkerId"
   }
 }
