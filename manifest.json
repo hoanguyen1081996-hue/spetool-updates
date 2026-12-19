@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-19T05:00:07.075Z",
+  "updatedAt": "2026-12-19T09:10:36.962Z",
   "server": {
     "version": "2.2.4",
     "releasedAt": "2026-12-18T17:52:28.318Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.2.4: Chấm dứt triệt để vòng lặp EADDRINUSE 127.0.0.1:3111..3113 sau OTA restart / Làm mới Pool: gắn cờ shard.stopped + kiểm tra this.shards.includes(shard) trong child.on('exit') để shard cũ không tự hồi sinh, await taskkill /F /T trong _stopAllShardsOnly và tự dọn tiến trình shardWorker.js mồ côi giữ cổng trước khi spawn & khi exit code 99"
   },
   "client": {
-    "version": "2.3.28",
-    "releasedAt": "2026-12-19T04:59:23.916Z",
-    "downloadPath": "releases/client-patch-v2.3.28.zip",
-    "sizeBytes": 3108245,
-    "sha256": "44579ebec637c922e6b50ae8956224a5645d7d828e04e4d8a3eedc6e6be042dc",
-    "notes": "Client v2.3.28: Sửa triệt để lỗi HTTP 418 (90309999) khi cào video Reup (timeline/me, timeline/single): giữ đầy đủ bộ header chống act=2 (shps-token, af-ac-enc-sz-token, af-ac-enc-dat, x-sap-sec) trong buildReupGetHeaders, bật forbidSoftBurned=true, tạo TLS session mới sạch cho mỗi lượt thử và xoay tối đa 5 máy sạch qua excludeWorkerId"
+    "version": "2.3.29",
+    "releasedAt": "2026-12-19T09:09:54.682Z",
+    "downloadPath": "releases/client-patch-v2.3.29.zip",
+    "sizeBytes": 3179645,
+    "sha256": "12eb5c8d3696238230ce42b58e05a76ed3d190f2eb2554caf28d8bf6a8894f66",
+    "notes": "Khong khoa ao 50/50 khi gap 400002 ma so video thanh cong trong ngay chua du 50, tu dong go khoa ao cu khi khoi dong"
   }
 }
