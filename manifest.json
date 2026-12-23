@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-19T09:10:36.962Z",
+  "updatedAt": "2026-12-23T09:41:49.490Z",
   "server": {
     "version": "2.2.4",
     "releasedAt": "2026-12-18T17:52:28.318Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.2.4: Chấm dứt triệt để vòng lặp EADDRINUSE 127.0.0.1:3111..3113 sau OTA restart / Làm mới Pool: gắn cờ shard.stopped + kiểm tra this.shards.includes(shard) trong child.on('exit') để shard cũ không tự hồi sinh, await taskkill /F /T trong _stopAllShardsOnly và tự dọn tiến trình shardWorker.js mồ côi giữ cổng trước khi spawn & khi exit code 99"
   },
   "client": {
-    "version": "2.3.29",
-    "releasedAt": "2026-12-19T09:09:54.682Z",
-    "downloadPath": "releases/client-patch-v2.3.29.zip",
-    "sizeBytes": 3179645,
-    "sha256": "12eb5c8d3696238230ce42b58e05a76ed3d190f2eb2554caf28d8bf6a8894f66",
-    "notes": "Khong khoa ao 50/50 khi gap 400002 ma so video thanh cong trong ngay chua du 50, tu dong go khoa ao cu khi khoi dong"
+    "version": "2.3.30",
+    "releasedAt": "2026-12-23T09:40:33.263Z",
+    "downloadPath": "releases/client-patch-v2.3.30.zip",
+    "sizeBytes": 3161320,
+    "sha256": "9e695ab3a2dc2f8938dedd12719b7b62797a4c4615b6a2db959000a2f10732b8",
+    "notes": "Gap 400002 khi chua du 50 video trong ngay se giu luong inprogress va tu dong nghi 20 phut roi chay tiep"
   }
 }
