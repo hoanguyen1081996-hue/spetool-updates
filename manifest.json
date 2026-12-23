@@ -1,7 +1,7 @@
 {
   "repo": "hoanguyen1081996-hue/spetool-updates",
   "branch": "main",
-  "updatedAt": "2026-12-23T09:41:49.490Z",
+  "updatedAt": "2026-12-23T15:16:03.250Z",
   "server": {
     "version": "2.2.4",
     "releasedAt": "2026-12-18T17:52:28.318Z",
@@ -11,11 +11,11 @@
     "notes": "Server v2.2.4: Chấm dứt triệt để vòng lặp EADDRINUSE 127.0.0.1:3111..3113 sau OTA restart / Làm mới Pool: gắn cờ shard.stopped + kiểm tra this.shards.includes(shard) trong child.on('exit') để shard cũ không tự hồi sinh, await taskkill /F /T trong _stopAllShardsOnly và tự dọn tiến trình shardWorker.js mồ côi giữ cổng trước khi spawn & khi exit code 99"
   },
   "client": {
-    "version": "2.3.30",
-    "releasedAt": "2026-12-23T09:40:33.263Z",
-    "downloadPath": "releases/client-patch-v2.3.30.zip",
-    "sizeBytes": 3161320,
-    "sha256": "9e695ab3a2dc2f8938dedd12719b7b62797a4c4615b6a2db959000a2f10732b8",
-    "notes": "Gap 400002 khi chua du 50 video trong ngay se giu luong inprogress va tu dong nghi 20 phut roi chay tiep"
+    "version": "2.3.31",
+    "releasedAt": "2026-12-23T15:15:02.765Z",
+    "downloadPath": "releases/client-patch-v2.3.31.zip",
+    "sizeBytes": 3168062,
+    "sha256": "290f73fbf73bdfee5f77e2b72d29b69082a822a447c6f7b47654e5b7ddd8a645",
+    "notes": "Nang gioi han luong upload dong thoi mac dinh len 50 luong va toi uu toc do SmartHD FFmpeg"
   }
 }
